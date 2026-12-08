@@ -1,0 +1,46 @@
+[
+  {
+    "id": "F45",
+    "title": "Redux Todo list",
+    "source": "examples/todos",
+    "commit": "67a2f96073a21ce0366b673ff0372daf6ee409c3",
+    "repo": "https://github.com/reduxjs/redux",
+    "action": "redux-todo",
+    "probe": "todos-form",
+    "charts": [],
+    "tables": []
+  },
+  {
+    "id": "F46",
+    "title": "Redux shopping cart",
+    "source": "examples/shopping-cart",
+    "commit": "67a2f96073a21ce0366b673ff0372daf6ee409c3",
+    "repo": "https://github.com/reduxjs/redux",
+    "action": "redux-cart",
+    "probe": "shop-products",
+    "charts": [],
+    "tables": []
+  },
+  {
+    "id": "F47",
+    "title": "Material UI checkout",
+    "source": "docs/data/material/getting-started/templates/checkout",
+    "commit": "1d94055b267ba5f6f0edbcbe8a364d5d2a441385",
+    "repo": "https://github.com/mui/material-ui",
+    "action": "mui-checkout",
+    "probe": "checkout-actions",
+    "charts": [],
+    "tables": []
+  },
+  {
+    "id": "F48",
+    "title": "Material UI dashboard",
+    "source": "docs/data/material/getting-started/templates/dashboard",
+    "commit": "1d94055b267ba5f6f0edbcbe8a364d5d2a441385",
+    "repo": "https://github.com/mui/material-ui",
+    "action": "mui-dashboard",
+    "probe": "dashboard-app-selector",
+    "charts": [],
+    "tables": []
+  }
+]

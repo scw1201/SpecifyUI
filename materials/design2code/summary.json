@@ -1,0 +1,148 @@
+{
+  "dataset": "SALT-NLP/Design2Code",
+  "dataset_revision": "e2f61f6e9d9b5ee201b81d8e0ae4d37aa13f8f25",
+  "statistical_settings": {
+    "resampling_seed": 20261120,
+    "bootstrap_resamples": 10000,
+    "sign_flips": 50000,
+    "adjustment": "Holm across three paired metrics within each cohort"
+  },
+  "cohorts": {
+    "full": {
+      "pages": 484,
+      "shared_extraction": 480,
+      "paired_pages": 454,
+      "coverage": {
+        "text": {
+          "compiled": 464,
+          "rendered": 464
+        },
+        "spec": {
+          "compiled": 468,
+          "rendered": 464
+        }
+      },
+      "paired_metrics": {
+        "mse": {
+          "n": 454,
+          "text_mean": 0.043859021515035186,
+          "spec_mean": 0.02285084336822713,
+          "text_sd": 0.04568449005939543,
+          "spec_sd": 0.019173766992825386,
+          "spec_minus_text": -0.021008178146808058,
+          "ci95": [
+            -0.024969917122464644,
+            -0.017375534913974318
+          ],
+          "permutation_p": 1.999960000799984e-05,
+          "spec_wins": 369,
+          "ties": 0,
+          "text_wins": 85,
+          "holm_p": 5.9998800023999525e-05
+        },
+        "ssim": {
+          "n": 454,
+          "text_mean": 0.8178410977781607,
+          "spec_mean": 0.8513214307209469,
+          "text_sd": 0.08256854230337723,
+          "spec_sd": 0.0671910388445319,
+          "spec_minus_text": 0.0334803329427862,
+          "ci95": [
+            0.029290161252284366,
+            0.03791090354060812
+          ],
+          "permutation_p": 1.999960000799984e-05,
+          "spec_wins": 383,
+          "ties": 0,
+          "text_wins": 71,
+          "holm_p": 5.9998800023999525e-05
+        },
+        "clip": {
+          "n": 454,
+          "text_mean": 0.9204949788530682,
+          "spec_mean": 0.9268155391382686,
+          "text_sd": 0.05829908869624374,
+          "spec_sd": 0.054835867547095365,
+          "spec_minus_text": 0.0063205602852004,
+          "ci95": [
+            0.003908620669593859,
+            0.008956900657741563
+          ],
+          "permutation_p": 1.999960000799984e-05,
+          "spec_wins": 282,
+          "ties": 0,
+          "text_wins": 172,
+          "holm_p": 5.9998800023999525e-05
+        }
+      }
+    },
+    "outside_prompt_development": {
+      "pages": 454,
+      "shared_extraction": 450,
+      "paired_pages": 426,
+      "coverage": {
+        "text": {
+          "compiled": 436,
+          "rendered": 436
+        },
+        "spec": {
+          "compiled": 438,
+          "rendered": 434
+        }
+      },
+      "paired_metrics": {
+        "mse": {
+          "n": 426,
+          "text_mean": 0.04403071069449163,
+          "spec_mean": 0.02249623436282839,
+          "text_sd": 0.04672789411209194,
+          "spec_sd": 0.01929639543038258,
+          "spec_minus_text": -0.021534476331663246,
+          "ci95": [
+            -0.025650039387690608,
+            -0.017678981731987835
+          ],
+          "permutation_p": 1.999960000799984e-05,
+          "spec_wins": 344,
+          "ties": 0,
+          "text_wins": 82,
+          "holm_p": 5.9998800023999525e-05
+        },
+        "ssim": {
+          "n": 426,
+          "text_mean": 0.818645137016762,
+          "spec_mean": 0.8526482474356191,
+          "text_sd": 0.08339189055918494,
+          "spec_sd": 0.06732671372492632,
+          "spec_minus_text": 0.03400311041885699,
+          "ci95": [
+            0.02957056127488613,
+            0.03866395169055798
+          ],
+          "permutation_p": 1.999960000799984e-05,
+          "spec_wins": 360,
+          "ties": 0,
+          "text_wins": 66,
+          "holm_p": 5.9998800023999525e-05
+        },
+        "clip": {
+          "n": 426,
+          "text_mean": 0.9200309529241997,
+          "spec_mean": 0.926445544539792,
+          "text_sd": 0.05862068969167322,
+          "spec_sd": 0.05554928439679674,
+          "spec_minus_text": 0.006414591615592217,
+          "ci95": [
+            0.003807252696096762,
+            0.009086643353123655
+          ],
+          "permutation_p": 1.999960000799984e-05,
+          "spec_wins": 267,
+          "ties": 0,
+          "text_wins": 159,
+          "holm_p": 5.9998800023999525e-05
+        }
+      }
+    }
+  }
+}

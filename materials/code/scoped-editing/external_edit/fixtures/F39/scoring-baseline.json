@@ -1,0 +1,280 @@
+{
+  "nodes": {
+    "inbox-heading": {
+      "x": 0,
+      "y": 19.90625,
+      "width": 1440,
+      "height": 33,
+      "right": 1440,
+      "bottom": 52.90625,
+      "ancestors": [
+        1
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "inbox-list": {
+      "x": 0,
+      "y": 72.8125,
+      "width": 1440,
+      "height": 147,
+      "right": 1440,
+      "bottom": 219.8125,
+      "ancestors": [
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 40,
+      "pr": 0
+    },
+    "inbox-divider": {
+      "x": 40,
+      "y": 179.8125,
+      "width": 1400,
+      "height": 2,
+      "right": 1440,
+      "bottom": 181.8125,
+      "ancestors": [
+        3,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 1,
+      "pr": 1
+    },
+    "selected-status": {
+      "x": 40,
+      "y": 197.8125,
+      "width": 1400,
+      "height": 22,
+      "right": 1440,
+      "bottom": 219.8125,
+      "ancestors": [
+        4,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    }
+  },
+  "signatures": {
+    "inbox-heading": {
+      "texts": [
+        "Inbox"
+      ],
+      "controls": [],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "24px",
+        "700",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "inbox-list": {
+      "texts": [
+        "Ready for adventure?",
+        "Time to check in!",
+        "Festival Begins in Just SEVEN Days!",
+        "You selected",
+        "0",
+        "letters"
+      ],
+      "controls": [
+        [
+          "INPUT",
+          "checkbox",
+          null,
+          "on",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "INPUT",
+          "checkbox",
+          null,
+          "on",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "INPUT",
+          "checkbox",
+          null,
+          "on",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ]
+      ],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": [
+        [
+          "inbox-divider",
+          40,
+          107,
+          1400,
+          2
+        ],
+        [
+          "selected-status",
+          40,
+          125,
+          1400,
+          22
+        ]
+      ]
+    },
+    "inbox-divider": {
+      "texts": [],
+      "controls": [],
+      "style": [
+        "block",
+        "rgb(128, 128, 128)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "inset",
+        "1px",
+        "rgb(128, 128, 128)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "selected-status": {
+      "texts": [
+        "You selected",
+        "0",
+        "letters"
+      ],
+      "controls": [],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    }
+  },
+  "geometry": {
+    "1": {
+      "x": 0,
+      "y": 19.90625,
+      "width": 1440,
+      "height": 33,
+      "right": 1440,
+      "bottom": 52.90625,
+      "pl": 0,
+      "pr": 0
+    },
+    "2": {
+      "x": 0,
+      "y": 72.8125,
+      "width": 1440,
+      "height": 147,
+      "right": 1440,
+      "bottom": 219.8125,
+      "pl": 40,
+      "pr": 0
+    },
+    "3": {
+      "x": 40,
+      "y": 179.8125,
+      "width": 1400,
+      "height": 2,
+      "right": 1440,
+      "bottom": 181.8125,
+      "pl": 1,
+      "pr": 1
+    },
+    "4": {
+      "x": 40,
+      "y": 197.8125,
+      "width": 1400,
+      "height": 22,
+      "right": 1440,
+      "bottom": 219.8125,
+      "pl": 0,
+      "pr": 0
+    }
+  },
+  "domOrder": [
+    "inbox-heading",
+    "inbox-list",
+    "inbox-divider",
+    "selected-status"
+  ],
+  "horizontalOverflow": false,
+  "fixedPixels": {
+    "inbox-heading": [
+      0,
+      19,
+      1440,
+      34,
+      "5a5ded3b3e877489c9748fe5fc5b277e306cdc405822315a35783b2a6865fc8b",
+      0
+    ]
+  },
+  "interaction": true
+}

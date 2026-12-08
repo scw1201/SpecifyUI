@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="SpecifyUI combines reference-based design with editable structured specifications for controllable UI generation and refinement."><title>SpecifyUI</title><style>
+    :root { --ink:#172033; --muted:#647084; --line:#e5e9f0; --blue:#315be8; --soft:#f5f7fb; }
+    * { box-sizing: border-box; }
+    body { margin:0; color:var(--ink); background:#fff; font:16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    a { color:inherit; }
+    .wrap { width:min(1080px, calc(100% - 40px)); margin:auto; }
+    header { padding:88px 0 54px; text-align:center; background:linear-gradient(180deg,#f4f7ff 0%,#fff 100%); }
+    h1 { margin:0; font-size:clamp(3rem,7vw,6.2rem); line-height:.98; letter-spacing:-.055em; }
+    .subtitle { max-width:900px; margin:24px auto 0; color:#354158; font-size:clamp(1.2rem,2.2vw,1.7rem); line-height:1.35; }
+    .authors { max-width:920px; margin:30px auto 0; font-size:1.05rem; }
+    .affiliations { margin:8px auto 0; color:var(--muted); font-size:.94rem; }
+    .actions { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin-top:30px; }
+    .button { display:inline-flex; align-items:center; min-height:44px; padding:0 20px; border:1px solid var(--line); border-radius:999px; background:#fff; text-decoration:none; font-weight:650; }
+    .button.primary { color:#fff; background:var(--ink); border-color:var(--ink); }
+    .button.disabled { color:#8590a3; background:#f6f7fa; cursor:default; }
+    main { padding:32px 0 88px; }
+    .stats { display:grid; grid-template-columns:repeat(4,1fr); border:1px solid var(--line); border-radius:20px; overflow:hidden; box-shadow:0 14px 40px rgba(24,35,60,.06); }
+    .stat { padding:26px 18px; text-align:center; border-right:1px solid var(--line); }
+    .stat:last-child { border:0; }
+    .stat strong { display:block; font-size:2rem; line-height:1.1; }
+    .stat span { color:var(--muted); font-size:.92rem; }
+    section { margin-top:72px; }
+    h2 { margin:0 0 22px; font-size:2rem; letter-spacing:-.025em; }
+    .lead { color:#364158; font-size:1.08rem; }
+    .figure { padding:22px; border:1px solid var(--line); border-radius:20px; background:var(--soft); }
+    .figure img { display:block; width:100%; border-radius:10px; background:#fff; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card { padding:24px; border:1px solid var(--line); border-radius:18px; background:#fff; }
+    .card .index { color:var(--blue); font-weight:750; font-size:.86rem; letter-spacing:.08em; }
+    .card h3 { margin:8px 0 10px; font-size:1.18rem; }
+    .card p { margin:0; color:var(--muted); }
+    .tags { display:flex; flex-wrap:wrap; gap:12px; }
+    .tag { padding:12px 18px; border-radius:999px; background:#eef2ff; color:#2849b6; font-weight:700; }
+    footer { padding:28px 0; border-top:1px solid var(--line); color:var(--muted); text-align:center; font-size:.9rem; }
+    @media (max-width:760px) { header{padding-top:62px}.stats,.grid{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line)}.stat:last-child{border-bottom:0}section{margin-top:54px} }
+  
+html{scroll-behavior:smooth}a:focus-visible,button:focus-visible{outline:3px solid #315be8;outline-offset:5px}.button:hover{border-color:var(--blue);transform:translateY(-1px)}.button{transition:transform .15s,border-color .15s}.figure{margin:0}.figure a{display:block}.figure figcaption{margin:16px 0 0;color:var(--muted);font-size:1rem}.eyebrow{color:var(--blue);font-weight:650;letter-spacing:.08em;margin:0 0 22px}.resource-list{border-top:1px solid var(--line)}.resource{display:grid;grid-template-columns:240px 1fr;gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}.resource h3{margin:0;font-size:1.08rem}.resource p{margin:0;color:var(--muted)}.resource a{color:var(--blue);text-underline-offset:4px}.section-intro{color:var(--muted);max-width:800px;margin-top:-10px;margin-bottom:26px}.citation{background:var(--soft);padding:24px;border-radius:16px;overflow:auto;font:14px/1.7 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}button{font:inherit;cursor:pointer}.citation-head{display:flex;align-items:center;justify-content:space-between;gap:16px}.citation-head h2{margin:0}.citation-head .button{font-size:14px}sup{font-size:.7em}.figure+.figure{margin-top:24px}.stat span{font-size:1rem}.lead{line-height:1.85}.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;padding:10px;background:white;z-index:2}@media(max-width:760px){.resource{grid-template-columns:1fr;gap:8px}.wrap{width:calc(100% - 32px)}.figure{padding:12px}.stats{grid-template-columns:repeat(2,1fr)}.stat{border-bottom:1px solid var(--line);border-right:1px solid var(--line)}.stat:nth-child(2){border-right:0}.stat:nth-child(3){border-bottom:0}h2{font-size:1.7rem}.subtitle{font-size:1.25rem}.authors{font-size:1rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+</style></head><body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><p class="eyebrow">REFERENCE-BASED UI DESIGN</p><h1>SpecifyUI</h1>
+<p class="subtitle">Bridging Structured Specifications and UI Generation<br>to Support Controllable Design Refinement</p>
+<p class="authors">Yunnong Chen<sup>1</sup> · Chengwei Shi<sup>1</sup> · Xinyu Yu<sup>1</sup> · Shixian Ding<sup>1</sup><br>Jingzhou Du<sup>2</sup> · Liuqing Chen<sup>3,*</sup></p>
+<p class="affiliations"><sup>1</sup> Zhejiang University · <sup>2</sup> 2012Lab – UCD Center, Huawei<br><sup>3</sup> College of Computer Science and Technology, Zhejiang University</p>
+<div class="actions"><a class="button primary" href="downloads/SpecifyUI-paper.pdf">Paper</a><a class="button" href="https://github.com/scw1201/SpecifyUI">GitHub</a><a class="button" href="#resources">Data &amp; Code</a><a class="button" href="downloads/SpecifyUI-open-data.zip" download>Download Materials</a></div></div></header>
+<main class="wrap" id="main">
+<figure class="figure"><a href="assets/overview.png" target="_blank" rel="noopener"><img src="assets/overview.png" alt="SpecifyUI workflow: extract elements from references, combine them in SPEC, and refine the generated interface."></a><figcaption>Extract design choices from references, combine them in an editable SPEC, and refine the resulting UI.</figcaption></figure>
+<section aria-label="Study overview"><div class="stats"><div class="stat"><strong>3</strong><span>Levels of design attributes</span></div><div class="stat"><strong>6</strong><span>Formative-study practitioners</span></div><div class="stat"><strong>48</strong><span>Reference screenshots</span></div><div class="stat"><strong>16</strong><span>User-study participants</span></div></div></section>
+<section id="abstract"><h2>Abstract</h2><p class="lead">UI designers draw layout, style, and component choices from references and refine them across versions. These choices need to remain accessible as edit targets after generation. We introduce SPEC, an editable representation of page-, region-, and component-level design decisions. Informed by a formative study with six practitioners, SpecifyUI extracts these decisions from screenshots, composes them across references, and generates executable prototypes. Under matched inputs, executable SPEC rendered successfully, met every edit target, and preserved every protected property in 21 of 24 React layout edits and 10 of 12 Redux and Material UI layout edits, compared with 17 of 24 and 5 of 12 for natural-language planning. Across 48 reference screenshots, Integrated SPEC achieved mean SSIM of 0.854 and CLIP similarity of 0.887, compared with 0.787 and 0.755 for Self-Revision Prompt. In a study with 16 participants completing two 30-minute tasks, experts rated SpecifyUI outputs higher on all four dimensions, with the largest task-adjusted difference in component correctness: 1.54 points on a seven-point scale. Participants also reported greater creative agency.</p></section>
+<section><h2>From Design Intent to an Editable SPEC</h2><p class="section-intro">SPEC keeps design choices visible at three levels, connecting what designers want with what the generator implements.</p><figure class="figure"><a href="assets/spec.png" target="_blank" rel="noopener"><img src="assets/spec.png" loading="lazy" alt="User intent, page and region SPEC attributes, and the generated port-efficiency dashboard."></a><figcaption>Design intent is expressed through page-, region-, and component-level attributes that guide UI generation.</figcaption></figure></section>
+<section><h2>Compose, Generate, Refine</h2><div class="grid"><article class="card"><h3>Compose from References</h3><p>Combine layout, style, and selected regions from multiple screenshots in a shared specification.</p></article><article class="card"><h3>Generate a Prototype</h3><p>Use the composed SPEC to guide the generation of an executable React interface.</p></article><article class="card"><h3>Edit Design Attributes</h3><p>Select a page, region, or component and change its SPEC attributes to refine the interface.</p></article></div></section>
+<section><h2>Refinement Through SPEC</h2><p class="section-intro">Designers can directly edit attributes or incorporate elements from another reference as their design develops.</p><figure class="figure"><a href="assets/refinement.png" target="_blank" rel="noopener"><img src="assets/refinement.png" loading="lazy" alt="SpecifyUI refinement interface showing the SPEC editing panel and reference-based editing workflow."></a><figcaption>Inspect and revise the design decisions behind the generated interface. Select an image to view it at full resolution.</figcaption></figure></section>
+<section id="resources"><h2>Data &amp; Experiment Code</h2><p class="section-intro">Download the complete materials or explore the study data, schema, prompts, and experiment scripts below.</p><div class="resource-list">
+<div class="resource"><h3><a href="downloads/SpecifyUI-open-data.zip" download>Complete Materials</a></h3><p>Questionnaire responses, reconstruction and editing results, timing data, SPEC schema, prompts, and experiment and statistical analysis scripts.</p></div>
+<div class="resource"><h3><a href="materials/README.md">Data Guide</a></h3><p>Descriptions of the released tables, measurements, source datasets, and file-integrity checks.</p></div>
+<div class="resource"><h3><a href="materials/code/README.md">Experiment Code</a></h3><p>Instructions for reconstruction and scoped-editing experiments, plus commands for recomputing the reported statistics.</p></div>
+<div class="resource"><h3><a href="downloads/SpecifyUI-paper.pdf">Paper &amp; Appendices</a></h3><p>The manuscript includes the SPEC schema, complete example, extraction and generation prompts, and detailed evaluation results.</p></div>
+</div></section>
+<section><div class="citation-head"><h2>Citation</h2><button class="button" id="copy" type="button">Copy BibTeX</button></div><pre class="citation" id="bib">@misc{chen_specifyui,
+  title = {SpecifyUI: Bridging Structured Specifications and UI Generation to Support Controllable Design Refinement},
+  author = {Chen, Yunnong and Shi, Chengwei and Yu, Xinyu and Ding, Shixian and Du, Jingzhou and Chen, Liuqing},
+  howpublished = {Manuscript}
+}</pre><p id="copy-status" role="status" aria-live="polite"></p></section>
+</main><footer><div class="wrap">SpecifyUI · <a href="mailto:chenlq@zju.edu.cn">Contact</a></div></footer>
+<script>document.getElementById('copy').addEventListener('click',async()=>{const s=document.getElementById('copy-status');try{await navigator.clipboard.writeText(document.getElementById('bib').textContent);s.textContent='Citation copied.';}catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('bib'));const selection=window.getSelection();selection.removeAllRanges();selection.addRange(r);s.textContent='Citation selected. Press Ctrl+C or Command+C to copy.';}});</script></body></html>

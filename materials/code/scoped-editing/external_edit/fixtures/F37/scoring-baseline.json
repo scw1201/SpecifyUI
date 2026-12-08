@@ -1,0 +1,344 @@
+{
+  "nodes": {
+    "search-form": {
+      "x": 5,
+      "y": 5,
+      "width": 1430,
+      "height": 50,
+      "right": 1435,
+      "bottom": 55,
+      "ancestors": [
+        1,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "query-input": {
+      "x": 5,
+      "y": 7,
+      "width": 153,
+      "height": 21,
+      "right": 158,
+      "bottom": 28,
+      "ancestors": [
+        3,
+        1,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 4,
+      "pr": 4
+    },
+    "stock-choice": {
+      "x": 5,
+      "y": 33,
+      "width": 1430,
+      "height": 22,
+      "right": 1435,
+      "bottom": 55,
+      "ancestors": [
+        4,
+        1,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "product-table": {
+      "x": 5,
+      "y": 60,
+      "width": 145.265625,
+      "height": 266,
+      "right": 150.265625,
+      "bottom": 326,
+      "ancestors": [
+        5,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    }
+  },
+  "signatures": {
+    "search-form": {
+      "texts": [
+        "Only show products in stock"
+      ],
+      "controls": [
+        [
+          "INPUT",
+          "text",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "INPUT",
+          "checkbox",
+          null,
+          "on",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ]
+      ],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": [
+        [
+          "query-input",
+          0,
+          2,
+          153,
+          21
+        ],
+        [
+          "stock-choice",
+          0,
+          28,
+          1430,
+          22
+        ]
+      ]
+    },
+    "query-input": {
+      "texts": [],
+      "controls": [
+        [
+          "INPUT",
+          "text",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ]
+      ],
+      "style": [
+        "inline-block",
+        "rgb(0, 0, 0)",
+        "rgb(255, 255, 255)",
+        "13.3333px",
+        "400",
+        "normal",
+        "0px",
+        "inset",
+        "2px",
+        "rgb(118, 118, 118)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "stock-choice": {
+      "texts": [
+        "Only show products in stock"
+      ],
+      "controls": [
+        [
+          "INPUT",
+          "checkbox",
+          null,
+          "on",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ]
+      ],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "product-table": {
+      "texts": [
+        "Name",
+        "Price",
+        "Fruits",
+        "Apple",
+        "$1",
+        "Dragonfruit",
+        "$1",
+        "Passionfruit",
+        "$2",
+        "Vegetables",
+        "Spinach",
+        "$2",
+        "Pumpkin",
+        "$4",
+        "Peas",
+        "$1"
+      ],
+      "controls": [],
+      "style": [
+        "table",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": [],
+      "table": [
+        [
+          "Name",
+          "Price"
+        ],
+        [
+          "Fruits"
+        ],
+        [
+          "Apple",
+          "$1"
+        ],
+        [
+          "Dragonfruit",
+          "$1"
+        ],
+        [
+          "Passionfruit",
+          "$2"
+        ],
+        [
+          "Vegetables"
+        ],
+        [
+          "Spinach",
+          "$2"
+        ],
+        [
+          "Pumpkin",
+          "$4"
+        ],
+        [
+          "Peas",
+          "$1"
+        ]
+      ]
+    }
+  },
+  "geometry": {
+    "1": {
+      "x": 5,
+      "y": 5,
+      "width": 1430,
+      "height": 50,
+      "right": 1435,
+      "bottom": 55,
+      "pl": 0,
+      "pr": 0
+    },
+    "2": {
+      "x": 5,
+      "y": 5,
+      "width": 1430,
+      "height": 321,
+      "right": 1435,
+      "bottom": 326,
+      "pl": 0,
+      "pr": 0
+    },
+    "3": {
+      "x": 5,
+      "y": 7,
+      "width": 153,
+      "height": 21,
+      "right": 158,
+      "bottom": 28,
+      "pl": 4,
+      "pr": 4
+    },
+    "4": {
+      "x": 5,
+      "y": 33,
+      "width": 1430,
+      "height": 22,
+      "right": 1435,
+      "bottom": 55,
+      "pl": 0,
+      "pr": 0
+    },
+    "5": {
+      "x": 5,
+      "y": 60,
+      "width": 145.265625,
+      "height": 266,
+      "right": 150.265625,
+      "bottom": 326,
+      "pl": 0,
+      "pr": 0
+    }
+  },
+  "domOrder": [
+    "search-form",
+    "query-input",
+    "stock-choice",
+    "product-table"
+  ],
+  "horizontalOverflow": false,
+  "fixedPixels": {},
+  "interaction": true
+}

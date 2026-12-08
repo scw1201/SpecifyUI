@@ -1,0 +1,27 @@
+{
+  "Page_Composition": {
+    "Sections": [
+      {
+        "Data_Section_Id": "art-heading"
+      },
+      {
+        "Data_Section_Id": "my-art"
+      },
+      {
+        "Data_Section_Id": "my-art-heading"
+      },
+      {
+        "Data_Section_Id": "my-art-list"
+      },
+      {
+        "Data_Section_Id": "your-art"
+      },
+      {
+        "Data_Section_Id": "your-art-heading"
+      },
+      {
+        "Data_Section_Id": "your-art-list"
+      }
+    ]
+  }
+}

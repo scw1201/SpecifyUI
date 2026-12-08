@@ -1,0 +1,126 @@
+{
+  "sessions": 32,
+  "participants": 16,
+  "method": "Participant differences regressed on signed task assignment; df=14",
+  "contrast": "SpecifyUI minus Stitch+ChatGPT in seconds",
+  "multiplicity": "Holm adjustment across initial, refinement, and total time",
+  "phases": {
+    "initial": {
+      "estimate": 99.96250000000003,
+      "ci95": [
+        68.7294580891453,
+        131.19554191085476
+      ],
+      "p": 7.752123192562012e-06,
+      "groups": [
+        {
+          "task": "Task I",
+          "tool": "SpecifyUI",
+          "n": 8,
+          "mean": 319.57500000000005,
+          "sd": 40.6924264627777
+        },
+        {
+          "task": "Task I",
+          "tool": "Stitch+ChatGPT",
+          "n": 8,
+          "mean": 249.55,
+          "sd": 46.20126776244503
+        },
+        {
+          "task": "Task II",
+          "tool": "SpecifyUI",
+          "n": 8,
+          "mean": 379.875,
+          "sd": 34.22913337244417
+        },
+        {
+          "task": "Task II",
+          "tool": "Stitch+ChatGPT",
+          "n": 8,
+          "mean": 249.97500000000002,
+          "sd": 54.0860095456434
+        }
+      ],
+      "p_holm": 2.3256369577686036e-05
+    },
+    "refinement": {
+      "estimate": -174.9437500000001,
+      "ci95": [
+        -237.69334454796086,
+        -112.19415545203937
+      ],
+      "p": 3.3710984741675404e-05,
+      "groups": [
+        {
+          "task": "Task I",
+          "tool": "SpecifyUI",
+          "n": 8,
+          "mean": 620.4749999999999,
+          "sd": 93.24097428552689
+        },
+        {
+          "task": "Task I",
+          "tool": "Stitch+ChatGPT",
+          "n": 8,
+          "mean": 820.275,
+          "sd": 93.34242260163839
+        },
+        {
+          "task": "Task II",
+          "tool": "SpecifyUI",
+          "n": 8,
+          "mean": 729.95,
+          "sd": 70.76613395039828
+        },
+        {
+          "task": "Task II",
+          "tool": "Stitch+ChatGPT",
+          "n": 8,
+          "mean": 880.0375,
+          "sd": 71.56285823366358
+        }
+      ],
+      "p_holm": 6.742196948335081e-05
+    },
+    "total": {
+      "estimate": -74.98125000000009,
+      "ci95": [
+        -158.018361275911,
+        8.055861275910814
+      ],
+      "p": 0.07322961721425908,
+      "groups": [
+        {
+          "task": "Task I",
+          "tool": "SpecifyUI",
+          "n": 8,
+          "mean": 940.05,
+          "sd": 114.03951696044413
+        },
+        {
+          "task": "Task I",
+          "tool": "Stitch+ChatGPT",
+          "n": 8,
+          "mean": 1069.8249999999998,
+          "sd": 113.01066637395652
+        },
+        {
+          "task": "Task II",
+          "tool": "SpecifyUI",
+          "n": 8,
+          "mean": 1109.8249999999998,
+          "sd": 85.27325405508375
+        },
+        {
+          "task": "Task II",
+          "tool": "Stitch+ChatGPT",
+          "n": 8,
+          "mean": 1130.0125,
+          "sd": 96.30397466207864
+        }
+      ],
+      "p_holm": 0.07322961721425908
+    }
+  }
+}

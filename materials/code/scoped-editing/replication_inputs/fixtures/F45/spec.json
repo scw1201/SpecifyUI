@@ -1,0 +1,24 @@
+{
+  "Page_Composition": {
+    "Sections": [
+      {
+        "Data_Section_Id": "todos-create"
+      },
+      {
+        "Data_Section_Id": "todos-form"
+      },
+      {
+        "Data_Section_Id": "todos-input"
+      },
+      {
+        "Data_Section_Id": "todos-submit"
+      },
+      {
+        "Data_Section_Id": "todos-list"
+      },
+      {
+        "Data_Section_Id": "todos-filters"
+      }
+    ]
+  }
+}

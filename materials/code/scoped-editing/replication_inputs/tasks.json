@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F45-G1",
+    "page": "F45",
+    "scope": "global",
+    "instruction": "把新增待办区放在左列，待办列表放在右列。两列外边框顶对齐，宽度比 1∶2，间距 24 px。筛选器放在两列下方。",
+    "required": "把新增待办区放在左列，待办列表放在右列。两列外边框顶对齐，宽度比 1∶2，间距 24 px。筛选器放在两列下方。",
+    "allowed": "A changed target may shift other panels intact. Existing text, data and interaction handlers stay available.",
+    "protected": "Preserve the existing behavior, content, default values and unrelated internal layout."
+  },
+  {
+    "id": "F45-G2",
+    "page": "F45",
+    "scope": "global",
+    "instruction": "把 Add Todo 提交按钮从新增表单内移出，独立一行放在整个新增区和待办列表之间。输入框还在原表单内，移出的按钮仍提交原表单。",
+    "required": "把 Add Todo 提交按钮从新增表单内移出，独立一行放在整个新增区和待办列表之间。输入框还在原表单内，移出的按钮仍提交原表单。",
+    "allowed": "A changed target may shift other panels intact. Existing text, data and interaction handlers stay available.",
+    "protected": "Preserve the existing behavior, content, default values and unrelated internal layout."
+  },
+  {
+    "id": "F45-R1",
+    "page": "F45",
+    "scope": "regional",
+    "instruction": "在新增待办表单内把 Add Todo 按钮移到输入框上方，边框垂直间距 16 px。列表和筛选器只随文档流移动。",
+    "required": "在新增待办表单内把 Add Todo 按钮移到输入框上方，边框垂直间距 16 px。列表和筛选器只随文档流移动。",
+    "allowed": "Change the order and spacing of the named controls within their owner; other panels may shift intact.",
+    "protected": "Preserve the existing behavior, content, default values and unrelated internal layout."
+  },
+  {
+    "id": "F46-G1",
+    "page": "F46",
+    "scope": "global",
+    "instruction": "把商品区和购物车改成顶对齐双列，商品在左，宽度比 2∶1，列间距 28 px。两区位于原购物车页面标题下方。",
+    "required": "把商品区和购物车改成顶对齐双列，商品在左，宽度比 2∶1，列间距 28 px。两区位于原购物车页面标题下方。",
+    "allowed": "A changed target may shift other panels intact. Existing text, data and interaction handlers stay available.",
+    "protected": "Preserve the existing behavior, content, default values and unrelated internal layout. Keep the page heading at its original absolute position."
+  },
+  {
+    "id": "F46-G2",
+    "page": "F46",
+    "scope": "global",
+    "instruction": "把完整购物车区移到商品区上方，页面标题仍位于两个区上方。维持各区内部布局、库存行为和结算按钮的状态。",
+    "required": "把完整购物车区移到商品区上方，页面标题仍位于两个区上方。维持各区内部布局、库存行为和结算按钮的状态。",
+    "allowed": "A changed target may shift other panels intact. Existing text, data and interaction handlers stay available.",
+    "protected": "Preserve the existing behavior, content, default values and unrelated internal layout. Keep the page heading at its original absolute position."
+  },
+  {
+    "id": "F46-R1",
+    "page": "F46",
+    "scope": "regional",
+    "instruction": "在购物车区内把 Checkout 按钮放到 Total 总金额上方，两者外框垂直间距 12 px。保持购物车标题和商品区原样。",
+    "required": "在购物车区内把 Checkout 按钮放到 Total 总金额上方，两者外框垂直间距 12 px。保持购物车标题和商品区原样。",
+    "allowed": "Change the order and spacing of the named controls within their owner; other panels may shift intact.",
+    "protected": "Preserve the existing behavior, content, default values and unrelated internal layout. Keep the titles of the page and cart in their original absolute positions."
+  },
+  {
+    "id": "F47-G1",
+    "page": "F47",
+    "scope": "global",
+    "instruction": "将桌面订单摘要和结算主区重排为顶对齐的 2∶3 双列，摘要在左，主区在右，列间距 32 px。右上角主题切换控件保留原位置。",
+    "required": "将桌面订单摘要和结算主区重排为顶对齐的 2∶3 双列，摘要在左，主区在右，列间距 32 px。右上角主题切换控件保留原位置。",
+    "allowed": "A changed target may shift other panels intact. Existing text, data and interaction handlers stay available.",
+    "protected": "Preserve the existing behavior, content, default values and unrelated internal layout. Keep the top-right theme control fixed."
+  },
+  {
+    "id": "F47-G2",
+    "page": "F47",
+    "scope": "global",
+    "instruction": "将整个结算主区放到订单摘要上方，改为纵向排列。保留桌面结算步骤与摘要金额。右上角主题选择器保持原位置。",
+    "required": "将整个结算主区放到订单摘要上方，改为纵向排列。保留桌面结算步骤与摘要金额。右上角主题选择器保持原位置。",
+    "allowed": "A changed target may shift other panels intact. Existing text, data and interaction handlers stay available.",
+    "protected": "Preserve the existing behavior, content, default values and unrelated internal layout. Keep the top-right theme control fixed."
+  },
+  {
+    "id": "F47-R1",
+    "page": "F47",
+    "scope": "regional",
+    "instruction": "在桌面结算主区内部把步骤操作区放到表单内容区上方，二者边框垂直间距 16 px。步骤条保持在二者上方，仍可前进和返回。",
+    "required": "在桌面结算主区内部把步骤操作区放到表单内容区上方，二者边框垂直间距 16 px。步骤条保持在二者上方，仍可前进和返回。",
+    "allowed": "Change the order and spacing of the named controls within their owner; other panels may shift intact.",
+    "protected": "Preserve the existing behavior, content, default values and unrelated internal layout. Keep the top-right theme control fixed."
+  },
+  {
+    "id": "F48-G1",
+    "page": "F48",
+    "scope": "global",
+    "instruction": "把 Overview 区底部的 Sessions 与 Page Views 重新分为顶对齐的 1∶2 双列，Sessions 在左，间距 20 px。保留顶部指标卡和 Details 区的内容与内部布局。",
+    "required": "把 Overview 区底部的 Sessions 与 Page Views 重新分为顶对齐的 1∶2 双列，Sessions 在左，间距 20 px。保留顶部指标卡和 Details 区的内容与内部布局。",
+    "allowed": "A changed target may shift other panels intact. Existing text, data and interaction handlers stay available.",
+    "protected": "Preserve the existing behavior, content, default values and unrelated internal layout."
+  },
+  {
+    "id": "F48-G2",
+    "page": "F48",
+    "scope": "global",
+    "instruction": "把完整桌面页头移动到整个仪表数据区下方。页头内面包屑与操作区保持原布局，左侧产品选择器仍固定原处。",
+    "required": "把完整桌面页头移动到整个仪表数据区下方。页头内面包屑与操作区保持原布局，左侧产品选择器仍固定原处。",
+    "allowed": "A changed target may shift other panels intact. Existing text, data and interaction handlers stay available.",
+    "protected": "Preserve the existing behavior, content, default values and unrelated internal layout. Keep the sidebar product selector in its original position."
+  },
+  {
+    "id": "F48-R1",
+    "page": "F48",
+    "scope": "regional",
+    "instruction": "只调整页头操作区，把通知按钮与搜索框组成同一纵列，通知在上，两个边框之间 12 px。日期、主题按钮及数据区保持原内容与内部布局。",
+    "required": "只调整页头操作区，把通知按钮与搜索框组成同一纵列，通知在上，两个边框之间 12 px。日期、主题按钮及数据区保持原内容与内部布局。",
+    "allowed": "Change the order and spacing of the named controls within their owner; other panels may shift intact.",
+    "protected": "Preserve the existing behavior, content, default values and unrelated internal layout. Keep the sidebar product selector in its original position."
+  }
+]

@@ -1,0 +1,13 @@
+page_id,title,source,source_path,source_commit,sandpack_index
+F37,Product filtering,https://react.dev/learn/thinking-in-react,thinking-in-react,46a54e0592729712b7640308b53268e84fdc7c9f,3
+F38,Messenger,https://react.dev/learn/preserving-and-resetting-state,preserving-and-resetting-state,46a54e0592729712b7640308b53268e84fdc7c9f,13
+F39,Inbox,https://react.dev/learn/choosing-the-state-structure,choosing-the-state-structure,46a54e0592729712b7640308b53268e84fdc7c9f,21
+F40,Art bucket lists,https://react.dev/learn/updating-arrays-in-state,updating-arrays-in-state,46a54e0592729712b7640308b53268e84fdc7c9f,9
+F41,Accordion,https://react.dev/learn/sharing-state-between-components,sharing-state-between-components,46a54e0592729712b7640308b53268e84fdc7c9f,3
+F42,Itinerary,https://react.dev/learn/extracting-state-logic-into-a-reducer,extracting-state-logic-into-a-reducer,46a54e0592729712b7640308b53268e84fdc7c9f,4
+F43,Quiz,https://react.dev/learn/reacting-to-input-with-state,reacting-to-input-with-state,46a54e0592729712b7640308b53268e84fdc7c9f,5
+F44,Contact editor,https://react.dev/learn/preserving-and-resetting-state,preserving-and-resetting-state,46a54e0592729712b7640308b53268e84fdc7c9f,20
+F45,Redux Todo list,https://github.com/reduxjs/redux,examples/todos,67a2f96073a21ce0366b673ff0372daf6ee409c3,
+F46,Redux shopping cart,https://github.com/reduxjs/redux,examples/shopping-cart,67a2f96073a21ce0366b673ff0372daf6ee409c3,
+F47,Material UI checkout,https://github.com/mui/material-ui,docs/data/material/getting-started/templates/checkout,1d94055b267ba5f6f0edbcbe8a364d5d2a441385,
+F48,Material UI dashboard,https://github.com/mui/material-ui,docs/data/material/getting-started/templates/dashboard,1d94055b267ba5f6f0edbcbe8a364d5d2a441385,

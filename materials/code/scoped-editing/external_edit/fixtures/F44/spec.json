@@ -1,0 +1,27 @@
+{
+  "Page_Composition": {
+    "Sections": [
+      {
+        "Data_Section_Id": "contact-list"
+      },
+      {
+        "Data_Section_Id": "contact-divider"
+      },
+      {
+        "Data_Section_Id": "contact-editor"
+      },
+      {
+        "Data_Section_Id": "name-field"
+      },
+      {
+        "Data_Section_Id": "email-field"
+      },
+      {
+        "Data_Section_Id": "save-contact"
+      },
+      {
+        "Data_Section_Id": "reset-contact"
+      }
+    ]
+  }
+}

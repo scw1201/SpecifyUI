@@ -1,0 +1,567 @@
+{
+  "nodes": {
+    "contact-list": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 49,
+      "right": 1440,
+      "bottom": 49,
+      "ancestors": [
+        1,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "contact-divider": {
+      "x": 0,
+      "y": 57,
+      "width": 1440,
+      "height": 2,
+      "right": 1440,
+      "bottom": 59,
+      "ancestors": [
+        3,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 1,
+      "pr": 1
+    },
+    "contact-editor": {
+      "x": 0,
+      "y": 69,
+      "width": 1440,
+      "height": 99,
+      "right": 1440,
+      "bottom": 168,
+      "ancestors": [
+        4,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "name-field": {
+      "x": 0,
+      "y": 69,
+      "width": 1440,
+      "height": 23,
+      "right": 1440,
+      "bottom": 92,
+      "ancestors": [
+        5,
+        4,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "email-field": {
+      "x": 0,
+      "y": 102,
+      "width": 1440,
+      "height": 23,
+      "right": 1440,
+      "bottom": 125,
+      "ancestors": [
+        6,
+        4,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "save-contact": {
+      "x": 0,
+      "y": 137,
+      "width": 46.390625,
+      "height": 21,
+      "right": 46.390625,
+      "bottom": 158,
+      "ancestors": [
+        7,
+        4,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 8,
+      "pr": 8
+    },
+    "reset-contact": {
+      "x": 56.390625,
+      "y": 137,
+      "width": 50.828125,
+      "height": 21,
+      "right": 107.21875,
+      "bottom": 158,
+      "ancestors": [
+        8,
+        4,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 8,
+      "pr": 8
+    }
+  },
+  "signatures": {
+    "contact-list": {
+      "texts": [
+        "Taylor",
+        "Alice",
+        "Bob"
+      ],
+      "controls": [
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Taylor"
+        ],
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Alice"
+        ],
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Bob"
+        ]
+      ],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "contact-divider": {
+      "texts": [],
+      "controls": [],
+      "style": [
+        "block",
+        "rgb(128, 128, 128)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "inset",
+        "1px",
+        "rgb(128, 128, 128)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "contact-editor": {
+      "texts": [
+        "Name:",
+        "Email:",
+        "Save",
+        "Reset"
+      ],
+      "controls": [
+        [
+          "INPUT",
+          "text",
+          null,
+          "Taylor",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "INPUT",
+          "email",
+          null,
+          "taylor@mail.com",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Save"
+        ],
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Reset"
+        ]
+      ],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": [
+        [
+          "name-field",
+          0,
+          0,
+          1440,
+          23
+        ],
+        [
+          "email-field",
+          0,
+          33,
+          1440,
+          23
+        ],
+        [
+          "save-contact",
+          0,
+          68,
+          46.390625,
+          21
+        ],
+        [
+          "reset-contact",
+          56.390625,
+          68,
+          50.828125,
+          21
+        ]
+      ]
+    },
+    "name-field": {
+      "texts": [
+        "Name:"
+      ],
+      "controls": [
+        [
+          "INPUT",
+          "text",
+          null,
+          "Taylor",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ]
+      ],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "email-field": {
+      "texts": [
+        "Email:"
+      ],
+      "controls": [
+        [
+          "INPUT",
+          "email",
+          null,
+          "taylor@mail.com",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ]
+      ],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "save-contact": {
+      "texts": [
+        "Save"
+      ],
+      "controls": [
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Save"
+        ]
+      ],
+      "style": [
+        "inline-block",
+        "rgb(0, 0, 0)",
+        "rgb(239, 239, 239)",
+        "13.3333px",
+        "400",
+        "normal",
+        "0px",
+        "outset",
+        "2px",
+        "rgb(0, 0, 0)",
+        "none",
+        "center",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "reset-contact": {
+      "texts": [
+        "Reset"
+      ],
+      "controls": [
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Reset"
+        ]
+      ],
+      "style": [
+        "inline-block",
+        "rgb(0, 0, 0)",
+        "rgb(239, 239, 239)",
+        "13.3333px",
+        "400",
+        "normal",
+        "0px",
+        "outset",
+        "2px",
+        "rgb(0, 0, 0)",
+        "none",
+        "center",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    }
+  },
+  "geometry": {
+    "1": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 49,
+      "right": 1440,
+      "bottom": 49,
+      "pl": 0,
+      "pr": 0
+    },
+    "2": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 168,
+      "right": 1440,
+      "bottom": 168,
+      "pl": 0,
+      "pr": 0
+    },
+    "3": {
+      "x": 0,
+      "y": 57,
+      "width": 1440,
+      "height": 2,
+      "right": 1440,
+      "bottom": 59,
+      "pl": 1,
+      "pr": 1
+    },
+    "4": {
+      "x": 0,
+      "y": 69,
+      "width": 1440,
+      "height": 99,
+      "right": 1440,
+      "bottom": 168,
+      "pl": 0,
+      "pr": 0
+    },
+    "5": {
+      "x": 0,
+      "y": 69,
+      "width": 1440,
+      "height": 23,
+      "right": 1440,
+      "bottom": 92,
+      "pl": 0,
+      "pr": 0
+    },
+    "6": {
+      "x": 0,
+      "y": 102,
+      "width": 1440,
+      "height": 23,
+      "right": 1440,
+      "bottom": 125,
+      "pl": 0,
+      "pr": 0
+    },
+    "7": {
+      "x": 0,
+      "y": 137,
+      "width": 46.390625,
+      "height": 21,
+      "right": 46.390625,
+      "bottom": 158,
+      "pl": 8,
+      "pr": 8
+    },
+    "8": {
+      "x": 56.390625,
+      "y": 137,
+      "width": 50.828125,
+      "height": 21,
+      "right": 107.21875,
+      "bottom": 158,
+      "pl": 8,
+      "pr": 8
+    }
+  },
+  "domOrder": [
+    "contact-list",
+    "contact-divider",
+    "contact-editor",
+    "name-field",
+    "email-field",
+    "save-contact",
+    "reset-contact"
+  ],
+  "horizontalOverflow": false,
+  "fixedPixels": {
+    "contact-list": [
+      0,
+      0,
+      1440,
+      49,
+      "ea736f392a0fd928059a24d399d5c8ac713e48b23d43f263df8caa761ec5a6e6",
+      0
+    ]
+  },
+  "interaction": true
+}

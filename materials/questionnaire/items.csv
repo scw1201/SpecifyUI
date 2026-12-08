@@ -1,0 +1,11 @@
+questionnaire,item_id,measure_key,label_en,manuscript_wording_en,source_item_id,source_wording_zh
+RQ2,RQ2_Q1,providing_references,Providing references,The system allows me to provide reference images or ideas.,RQ2_Q1,Q1在生成 UI 时，我能有效地通过参考图或操作控制输出。
+RQ2,RQ2_Q2,articulation_efficiency,Articulation efficiency,The system allows me to efficiently communicate my design intentions.,RQ2_Q2,Q2 在编辑 UI 时，我能在全局、区域、组件三个层面灵活地修改结果。
+RQ2,RQ2_Q3,generation_controllability,Generation controllability,The system allows me to effectively control UI generation with reference images.,RQ2_Q5,Q5：我能否方便、顺畅地将参考图或想法传递给系统。
+RQ2,RQ2_Q4,multilevel_editing_flexibility,Multilevel editing flexibility,"The system allows me to flexibly edit UIs at global, regional, and component levels.",RQ2_Q4,Q4：系统是否支持我快速表达设计意图。
+RQ2,RQ2_Q5,intent_adherence,Intent adherence,The system allows me to generate UIs that follow the design intentions of reference images.,RQ2_Q3,Q3：系统生成的 UI 是否充分遵循了参考图表达的设计意图？
+RQ3,RQ3_Q1,ease_of_use,Ease of use,,RQ3_Q1,2、整体来说，我觉得该系统易于上手和操作。
+RQ3,RQ3_Q2,creative_agency,Creative agency,,RQ3_Q2,6、我觉得系统的交互方式让我能保持创作主导权，而不是被系统“牵着走”。
+RQ3,RQ3_Q3,workflow_alignment,Everyday workflow fit,,RQ3_Q3,12、系统的交互方式是否符合我日常设计的工作习惯？
+RQ3,RQ3_Q4,willingness_to_adopt,Willingness to adopt,,RQ3_Q4,13、我是否愿意在未来的真实设计任务中继续使用该系统？
+RQ3,RQ3_Q5,team_workflow_integration,Potential for team-workflow integration,,RQ3_Q5,14、我认为该系统有潜力融入实际团队的设计流程。

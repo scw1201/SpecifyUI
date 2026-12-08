@@ -1,0 +1,18 @@
+{
+  "Page_Composition": {
+    "Sections": [
+      {
+        "Data_Section_Id": "contacts-panel"
+      },
+      {
+        "Data_Section_Id": "compose-panel"
+      },
+      {
+        "Data_Section_Id": "message-field"
+      },
+      {
+        "Data_Section_Id": "send-action"
+      }
+    ]
+  }
+}

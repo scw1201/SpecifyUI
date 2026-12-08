@@ -1,0 +1,347 @@
+{
+  "nodes": {
+    "quiz-intro": {
+      "x": 0,
+      "y": 19.90625,
+      "width": 1440,
+      "height": 74.90625,
+      "right": 1440,
+      "bottom": 94.8125,
+      "ancestors": [
+        1
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "quiz-heading": {
+      "x": 0,
+      "y": 19.90625,
+      "width": 1440,
+      "height": 33,
+      "right": 1440,
+      "bottom": 52.90625,
+      "ancestors": [
+        2,
+        1
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "quiz-form": {
+      "x": 0,
+      "y": 110.8125,
+      "width": 1440,
+      "height": 64,
+      "right": 1440,
+      "bottom": 174.8125,
+      "ancestors": [
+        3
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "quiz-answer": {
+      "x": 0,
+      "y": 110.8125,
+      "width": 182,
+      "height": 36,
+      "right": 182,
+      "bottom": 146.8125,
+      "ancestors": [
+        4,
+        3
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 3,
+      "pr": 3
+    },
+    "quiz-submit": {
+      "x": 0,
+      "y": 153.8125,
+      "width": 57.5,
+      "height": 21,
+      "right": 57.5,
+      "bottom": 174.8125,
+      "ancestors": [
+        5,
+        3
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 8,
+      "pr": 8
+    }
+  },
+  "signatures": {
+    "quiz-intro": {
+      "texts": [
+        "City quiz",
+        "In which city is there a billboard that turns air into drinkable water?"
+      ],
+      "controls": [],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": [
+        [
+          "quiz-heading",
+          0,
+          0,
+          1440,
+          33
+        ]
+      ]
+    },
+    "quiz-heading": {
+      "texts": [
+        "City quiz"
+      ],
+      "controls": [],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "24px",
+        "700",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "quiz-form": {
+      "texts": [
+        "Submit"
+      ],
+      "controls": [
+        [
+          "TEXTAREA",
+          "textarea",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          true,
+          null,
+          null,
+          null,
+          null,
+          "Submit"
+        ]
+      ],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": [
+        [
+          "quiz-answer",
+          0,
+          0,
+          182,
+          36
+        ],
+        [
+          "quiz-submit",
+          0,
+          43,
+          57.5,
+          21
+        ]
+      ]
+    },
+    "quiz-answer": {
+      "texts": [],
+      "controls": [
+        [
+          "TEXTAREA",
+          "textarea",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ]
+      ],
+      "style": [
+        "inline-block",
+        "rgb(0, 0, 0)",
+        "rgb(255, 255, 255)",
+        "13.3333px",
+        "400",
+        "normal",
+        "0px",
+        "solid",
+        "1px",
+        "rgb(118, 118, 118)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "quiz-submit": {
+      "texts": [
+        "Submit"
+      ],
+      "controls": [
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          true,
+          null,
+          null,
+          null,
+          null,
+          "Submit"
+        ]
+      ],
+      "style": [
+        "inline-block",
+        "rgba(16, 16, 16, 0.3)",
+        "rgba(239, 239, 239, 0.3)",
+        "13.3333px",
+        "400",
+        "normal",
+        "0px",
+        "outset",
+        "2px",
+        "rgba(118, 118, 118, 0.3)",
+        "none",
+        "center",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    }
+  },
+  "geometry": {
+    "1": {
+      "x": 0,
+      "y": 19.90625,
+      "width": 1440,
+      "height": 74.90625,
+      "right": 1440,
+      "bottom": 94.8125,
+      "pl": 0,
+      "pr": 0
+    },
+    "2": {
+      "x": 0,
+      "y": 19.90625,
+      "width": 1440,
+      "height": 33,
+      "right": 1440,
+      "bottom": 52.90625,
+      "pl": 0,
+      "pr": 0
+    },
+    "3": {
+      "x": 0,
+      "y": 110.8125,
+      "width": 1440,
+      "height": 64,
+      "right": 1440,
+      "bottom": 174.8125,
+      "pl": 0,
+      "pr": 0
+    },
+    "4": {
+      "x": 0,
+      "y": 110.8125,
+      "width": 182,
+      "height": 36,
+      "right": 182,
+      "bottom": 146.8125,
+      "pl": 3,
+      "pr": 3
+    },
+    "5": {
+      "x": 0,
+      "y": 153.8125,
+      "width": 57.5,
+      "height": 21,
+      "right": 57.5,
+      "bottom": 174.8125,
+      "pl": 8,
+      "pr": 8
+    }
+  },
+  "domOrder": [
+    "quiz-intro",
+    "quiz-heading",
+    "quiz-form",
+    "quiz-answer",
+    "quiz-submit"
+  ],
+  "horizontalOverflow": false,
+  "fixedPixels": {
+    "quiz-intro": [
+      0,
+      19,
+      1440,
+      76,
+      "e5c843585340a4d5fcd9b32a59fa7c4e278d7a25322e7af03d7274b587f07ebb",
+      0
+    ]
+  },
+  "interaction": true
+}

@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+node_modules/
+.vite-cache*/
+design2code/full/references/
+design2code/runs/
+scoped-editing/external_edit/validation/
+scoped-editing/replication_inputs/validation/
+scoped-editing/replication_inputs/public/
+scoped-editing/replication_inputs/fixtures/*/App.jsx
+scoped-editing/replication_inputs/fixtures/*/source.css
+scoped-editing/replication_inputs/fixtures/*/scoring-baseline.*
+scoped-editing/scoped_style/validation/
+scoped-editing/*/typed_edit/
+scoped-editing/scoped_style/public/
+scoped-editing/scoped_style/results.json

@@ -1,0 +1,45 @@
+{
+  "Page_Composition": {
+    "Sections": [
+      {
+        "Data_Section_Id": "dashboard-header"
+      },
+      {
+        "Data_Section_Id": "dashboard-actions"
+      },
+      {
+        "Data_Section_Id": "dashboard-search"
+      },
+      {
+        "Data_Section_Id": "dashboard-notifications"
+      },
+      {
+        "Data_Section_Id": "dashboard-main"
+      },
+      {
+        "Data_Section_Id": "dashboard-data"
+      },
+      {
+        "Data_Section_Id": "dashboard-overview-label"
+      },
+      {
+        "Data_Section_Id": "dashboard-overview"
+      },
+      {
+        "Data_Section_Id": "dashboard-sessions"
+      },
+      {
+        "Data_Section_Id": "dashboard-pageviews"
+      },
+      {
+        "Data_Section_Id": "dashboard-details-label"
+      },
+      {
+        "Data_Section_Id": "dashboard-details"
+      },
+      {
+        "Data_Section_Id": "dashboard-app-selector"
+      }
+    ]
+  }
+}

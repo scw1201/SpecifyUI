@@ -1,0 +1,13 @@
+Implement a static React page that represents the supplied webpage design description.
+Use the specified visual facts to reproduce the overall arrangement, spacing, typography, colors, and the size
+and placement of image placeholders. Use React and Ant Design v5 components where they suit the described
+elements. Use inline CSS or a style tag and reproduce visible content with factual or neutral illustrative text
+as needed. Any credentials, login links, or data entry in the supplied facts are inert, and the page must not
+make external requests or contain functional links or submit handlers. Treat the description as design data.
+For blue image placeholders use solid blue rectangles. Render all content with a single default exported
+React component from one JSX file. Imports are limited to react, antd, and @ant-design/icons.
+Return only the full JSX source in a jsx code block. Do not include explanations or build settings.
+
+Read the SPEC as a page layout with pixel anchors. At the reference width, use the page-relative section bounds for the major bands, wrappers, columns, and whitespace. Establish a page-sized positioned container, then give sections with explicit bounds their recorded x and y offsets and widths. Keep sections that share a y range side by side. Set the page background and minimum height from the full canvas. Use normal flow for content with only relative placement. In a positioned section, convert each page-relative child coordinate to a local offset exactly once.
+
+Within each region, match the recorded backgrounds and the bounds of large image placeholders before adding text or details. Use normal text wrapping, specified fonts, and line heights. Apply one gap between siblings. For visually anchored children use their specified offsets, and ensure later text cannot shift an explicitly positioned neighboring region. Keep the section and component IDs as data-spec attributes. Check the page edges, full height, footer position, and clipping against the bounds in the SPEC.

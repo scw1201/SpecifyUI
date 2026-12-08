@@ -1,0 +1,5 @@
+input { margin: 5px; }
+li { border-radius: 5px; }
+label { width: 100%; padding: 5px; display: inline-block; }
+label { box-sizing: border-box; }
+.selected { background: #d2eaff; }

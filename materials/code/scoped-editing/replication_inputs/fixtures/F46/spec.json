@@ -1,0 +1,33 @@
+{
+  "Page_Composition": {
+    "Sections": [
+      {
+        "Data_Section_Id": "shop-title"
+      },
+      {
+        "Data_Section_Id": "shop-products"
+      },
+      {
+        "Data_Section_Id": "shop-products-heading"
+      },
+      {
+        "Data_Section_Id": "shop-inventory"
+      },
+      {
+        "Data_Section_Id": "shop-cart"
+      },
+      {
+        "Data_Section_Id": "shop-cart-heading"
+      },
+      {
+        "Data_Section_Id": "shop-cart-items"
+      },
+      {
+        "Data_Section_Id": "shop-total"
+      },
+      {
+        "Data_Section_Id": "shop-checkout"
+      }
+    ]
+  }
+}

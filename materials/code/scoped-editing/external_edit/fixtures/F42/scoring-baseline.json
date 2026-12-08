@@ -1,0 +1,463 @@
+{
+  "nodes": {
+    "task-heading": {
+      "x": 0,
+      "y": 21.4375,
+      "width": 1440,
+      "height": 45,
+      "right": 1440,
+      "bottom": 66.4375,
+      "ancestors": [
+        1
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "task-controls": {
+      "x": 0,
+      "y": 87.875,
+      "width": 1440,
+      "height": 31,
+      "right": 1440,
+      "bottom": 118.875,
+      "ancestors": [
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "task-input": {
+      "x": 0,
+      "y": 92.875,
+      "width": 153,
+      "height": 21,
+      "right": 153,
+      "bottom": 113.875,
+      "ancestors": [
+        3,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 4,
+      "pr": 4
+    },
+    "add-task": {
+      "x": 158,
+      "y": 92.875,
+      "width": 39.71875,
+      "height": 21,
+      "right": 197.71875,
+      "bottom": 113.875,
+      "ancestors": [
+        4,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 8,
+      "pr": 8
+    },
+    "task-list": {
+      "x": 0,
+      "y": 118.875,
+      "width": 1440,
+      "height": 93,
+      "right": 1440,
+      "bottom": 211.875,
+      "ancestors": [
+        5
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    }
+  },
+  "signatures": {
+    "task-heading": {
+      "texts": [
+        "Prague itinerary"
+      ],
+      "controls": [],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "32px",
+        "700",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "task-controls": {
+      "texts": [
+        "Add"
+      ],
+      "controls": [
+        [
+          "INPUT",
+          "text",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Add"
+        ]
+      ],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": [
+        [
+          "task-input",
+          0,
+          5,
+          153,
+          21
+        ],
+        [
+          "add-task",
+          158,
+          5,
+          39.71875,
+          21
+        ]
+      ]
+    },
+    "task-input": {
+      "texts": [],
+      "controls": [
+        [
+          "INPUT",
+          "text",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ]
+      ],
+      "style": [
+        "inline-block",
+        "rgb(0, 0, 0)",
+        "rgb(255, 255, 255)",
+        "13.3333px",
+        "400",
+        "normal",
+        "0px",
+        "inset",
+        "2px",
+        "rgb(118, 118, 118)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "add-task": {
+      "texts": [
+        "Add"
+      ],
+      "controls": [
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Add"
+        ]
+      ],
+      "style": [
+        "inline-block",
+        "rgb(0, 0, 0)",
+        "rgb(239, 239, 239)",
+        "13.3333px",
+        "400",
+        "normal",
+        "0px",
+        "outset",
+        "2px",
+        "rgb(0, 0, 0)",
+        "none",
+        "center",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "task-list": {
+      "texts": [
+        "Visit Kafka Museum",
+        "Edit",
+        "Delete",
+        "Watch a puppet show",
+        "Edit",
+        "Delete",
+        "Lennon Wall pic",
+        "Edit",
+        "Delete"
+      ],
+      "controls": [
+        [
+          "INPUT",
+          "checkbox",
+          null,
+          "on",
+          true,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Edit"
+        ],
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Delete"
+        ],
+        [
+          "INPUT",
+          "checkbox",
+          null,
+          "on",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Edit"
+        ],
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Delete"
+        ],
+        [
+          "INPUT",
+          "checkbox",
+          null,
+          "on",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Edit"
+        ],
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Delete"
+        ]
+      ],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    }
+  },
+  "geometry": {
+    "1": {
+      "x": 0,
+      "y": 21.4375,
+      "width": 1440,
+      "height": 45,
+      "right": 1440,
+      "bottom": 66.4375,
+      "pl": 0,
+      "pr": 0
+    },
+    "2": {
+      "x": 0,
+      "y": 87.875,
+      "width": 1440,
+      "height": 31,
+      "right": 1440,
+      "bottom": 118.875,
+      "pl": 0,
+      "pr": 0
+    },
+    "3": {
+      "x": 0,
+      "y": 92.875,
+      "width": 153,
+      "height": 21,
+      "right": 153,
+      "bottom": 113.875,
+      "pl": 4,
+      "pr": 4
+    },
+    "4": {
+      "x": 158,
+      "y": 92.875,
+      "width": 39.71875,
+      "height": 21,
+      "right": 197.71875,
+      "bottom": 113.875,
+      "pl": 8,
+      "pr": 8
+    },
+    "5": {
+      "x": 0,
+      "y": 118.875,
+      "width": 1440,
+      "height": 93,
+      "right": 1440,
+      "bottom": 211.875,
+      "pl": 0,
+      "pr": 0
+    }
+  },
+  "domOrder": [
+    "task-heading",
+    "task-controls",
+    "task-input",
+    "add-task",
+    "task-list"
+  ],
+  "horizontalOverflow": false,
+  "fixedPixels": {
+    "task-heading": [
+      0,
+      21,
+      1440,
+      46,
+      "afa95f023777b5c0bcd22187efb4a8394e68ce20d761bb45f7c53d9b316ef501",
+      0
+    ]
+  },
+  "interaction": true
+}

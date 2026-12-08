@@ -1,0 +1,24 @@
+{
+  "Page_Composition": {
+    "Sections": [
+      {
+        "Data_Section_Id": "city-heading"
+      },
+      {
+        "Data_Section_Id": "about-panel"
+      },
+      {
+        "Data_Section_Id": "about-panel-heading"
+      },
+      {
+        "Data_Section_Id": "about-panel-body"
+      },
+      {
+        "Data_Section_Id": "name-panel"
+      },
+      {
+        "Data_Section_Id": "name-panel-heading"
+      }
+    ]
+  }
+}

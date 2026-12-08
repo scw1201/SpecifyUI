@@ -1,0 +1,18 @@
+{
+  "Page_Composition": {
+    "Sections": [
+      {
+        "Data_Section_Id": "search-form"
+      },
+      {
+        "Data_Section_Id": "query-input"
+      },
+      {
+        "Data_Section_Id": "stock-choice"
+      },
+      {
+        "Data_Section_Id": "product-table"
+      }
+    ]
+  }
+}

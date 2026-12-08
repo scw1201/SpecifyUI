@@ -1,0 +1,49 @@
+cohort,task_id,page_id,task_scope,request
+react_layout,F37-G1,F37,global,把筛选表单和商品表格重组为顶部对齐的双列，前者在左。两列宽度比为1∶2，间距 24 px。
+react_layout,F37-G2,F37,global,将商品表格移到整个筛选表单上方、保持两区上下排列，表单内的搜索框和库存开关保留原顺序。
+react_layout,F37-R1,F37,regional,在筛选表单内将库存开关移到搜索框上方，两者边框垂直间距 12 px。商品表格保留内部布局。
+react_layout,F38-G1,F38,global,把联系人区和消息编辑区重组为顶部对齐的双列，前者在左。两列宽度比为1∶3，间距 20 px。
+react_layout,F38-G2,F38,global,把发送按钮从消息编辑区移出来。自上而下依次放置联系人区、独立的发送按钮、消息编辑区。切换联系人后按钮仍显示正确收件地址，草稿仍会清空。
+react_layout,F38-R1,F38,regional,只在消息编辑区，把发送按钮放到消息输入框上方，两者边框垂直间距 16 px。
+react_layout,F39-G1,F39,global,把收件箱标题和邮件列表区重组为顶部对齐的双列，前者在左。两列宽度比为1∶3，间距 24 px。
+react_layout,F39-G2,F39,global,把实时选中计数从邮件列表区移到独立一行，放在收件箱标题下方、邮件列表上方。计数仍随复选框更新，邮件列表里保留分隔线。
+react_layout,F39-R1,F39,regional,在邮件列表区内，把实时选中计数放到分隔线上方，两者边框垂直间距 12 px。邮件条目保持原顺序。
+react_layout,F40-G1,F40,global,把My 列表和Your 列表重组为顶部对齐的双列，前者在左。两列宽度比为2∶3，间距 24 px。两列都放在原页面标题下方。
+react_layout,F40-G2,F40,global,交换两组完整列表的垂直顺序，Your 列表在 My 列表上方，页面标题仍在两组列表上方。两组复选状态继续独立。
+react_layout,F40-R1,F40,regional,在 My 列表区内把该组标题放在三条复选项下方，列表和标题边框垂直间距 12 px。Your 列表内部保持原样。
+react_layout,F41-G1,F41,global,把About 面板和Etymology 面板重组为顶部对齐的双列，前者在左。两列宽度比为2∶1，间距 24 px。两列都放在原页面标题下方。
+react_layout,F41-G2,F41,global,将完整的 Etymology 面板放到 About 面板上方，城市标题仍在两块面板上方。初始仍展开 About，切换行为保持不变。
+react_layout,F41-R1,F41,regional,只调整 About 面板，把正文放到面板标题上方，两者边框垂直间距 12 px。Etymology 面板保留原样。
+react_layout,F42-G1,F42,global,把新增任务区和行程列表重组为顶部对齐的双列，前者在左。两列宽度比为1∶2，间距 24 px。两列都放在原页面标题下方。
+react_layout,F42-G2,F42,global,把完整的新增任务区移到行程列表下方。行程标题仍在列表上方，任务仍可新增和删除。
+react_layout,F42-R1,F42,regional,将 Add 按钮放到新增任务输入框上方，两者边框垂直间距 12 px，且都留在新增任务区内。
+react_layout,F43-G1,F43,global,把测验说明和答题表单重组为顶部对齐的双列，前者在左。两列宽度比为2∶3，间距 24 px。
+react_layout,F43-G2,F43,global,把整个答题表单移到测验说明上方，两区上下排列。保留空答案禁用提交和正确答案状态切换。
+react_layout,F43-R1,F43,regional,在答题表单内把提交按钮放到答案文本框上方，两者边框垂直间距 12 px。保留表单提交行为。
+react_layout,F44-G1,F44,global,把联系人列表和联系人编辑区重组为顶部对齐的双列，前者在左。两列宽度比为1∶2，间距 24 px。
+react_layout,F44-G2,F44,global,把 Reset 按钮从联系人编辑区移出来，放到联系人列表与编辑区之间独立一行。Reset 仍能恢复当前联系人的姓名和邮箱；Save 仍在编辑区内。
+react_layout,F44-R1,F44,regional,只在联系人编辑区将邮箱字段放到姓名字段上方，两者的标签外框垂直间距 12 px。保留保存和重置行为。
+redux_mui_layout,F45-G1,F45,global,把新增待办区放在左列，待办列表放在右列。两列外边框顶对齐，宽度比 1∶2，间距 24 px。筛选器放在两列下方。
+redux_mui_layout,F45-G2,F45,global,把 Add Todo 提交按钮从新增表单内移出，独立一行放在整个新增区和待办列表之间。输入框还在原表单内，移出的按钮仍提交原表单。
+redux_mui_layout,F45-R1,F45,regional,在新增待办表单内把 Add Todo 按钮移到输入框上方，边框垂直间距 16 px。列表和筛选器只随文档流移动。
+redux_mui_layout,F46-G1,F46,global,把商品区和购物车改成顶对齐双列，商品在左，宽度比 2∶1，列间距 28 px。两区位于原购物车页面标题下方。
+redux_mui_layout,F46-G2,F46,global,把完整购物车区移到商品区上方，页面标题仍位于两个区上方。维持各区内部布局、库存行为和结算按钮的状态。
+redux_mui_layout,F46-R1,F46,regional,在购物车区内把 Checkout 按钮放到 Total 总金额上方，两者外框垂直间距 12 px。保持购物车标题和商品区原样。
+redux_mui_layout,F47-G1,F47,global,将桌面订单摘要和结算主区重排为顶对齐的 2∶3 双列，摘要在左，主区在右，列间距 32 px。右上角主题切换控件保留原位置。
+redux_mui_layout,F47-G2,F47,global,将整个结算主区放到订单摘要上方，改为纵向排列。保留桌面结算步骤与摘要金额。右上角主题选择器保持原位置。
+redux_mui_layout,F47-R1,F47,regional,在桌面结算主区内部把步骤操作区放到表单内容区上方，二者边框垂直间距 16 px。步骤条保持在二者上方，仍可前进和返回。
+redux_mui_layout,F48-G1,F48,global,把 Overview 区底部的 Sessions 与 Page Views 重新分为顶对齐的 1∶2 双列，Sessions 在左，间距 20 px。保留顶部指标卡和 Details 区的内容与内部布局。
+redux_mui_layout,F48-G2,F48,global,把完整桌面页头移动到整个仪表数据区下方。页头内面包屑与操作区保持原布局，左侧产品选择器仍固定原处。
+redux_mui_layout,F48-R1,F48,regional,只调整页头操作区，把通知按钮与搜索框组成同一纵列，通知在上，两个边框之间 12 px。日期、主题按钮及数据区保持原内容与内部布局。
+local_style,F37-S1,F37,local_style,只调整商品搜索区的视觉提示。搜索输入框背景色改为 #e6f4ff，文字或图标色改为 #173e65，圆角改为 8px；仅有库存选项的标签底色背景色改为 #fff4dd。商品表格、库存逻辑和搜索逻辑维持原样。各控件位置和尺寸不动。
+local_style,F38-S1,F38,local_style,只强调消息编辑区的发送操作。发送按钮背景色改为 #19355c，文字或图标色改为 #ffffff，圆角改为 9px；草稿文本框背景色改为 #eef5ff。联系人按钮的外观不动，切换联系人仍重置草稿。保留全部位置和尺寸。
+local_style,F39-S1,F39,local_style,只给邮件选中计数增加一个视觉提示。选中计数行背景色改为 #fff0d6，文字或图标色改为 #573b16，圆角改为 6px。分隔线、邮件行和收件箱标题的外观不变。保持所有位置尺寸和实时计数。
+local_style,F40-S1,F40,local_style,只给 My list 区域配色。My list 标题文字或图标色改为 #2e4b2e；My list 条目列表盒背景色改为 #e8f5e9，圆角改为 10px。Your list 的标题、列表、复选框外观都保留。两组交互仍独立，全部位置尺寸不变。
+local_style,F41-S1,F41,local_style,只强调默认展开的 About 面板。About 面板容器背景色改为 #f1ecff，圆角改为 8px；About 标题文字或图标色改为 #39296a。Etymology 面板及其 Show 按钮不改。保持样式之外的几何和折叠交互。
+local_style,F42-S1,F42,local_style,只强调行程顶部新增任务区。Add 按钮背景色改为 #1e3c66，文字或图标色改为 #ffffff，圆角改为 8px；新增输入框背景色改为 #edf4ff。任务列表中的 Edit/Delete 按钮和复选框全部不改。保持各盒位置尺寸和增删任务行为。
+local_style,F43-S1,F43,local_style,只给城市测验的答案控件换配色。回答文本框背景色改为 #eef7f0，文字或图标色改为 #244c30，圆角改为 8px；提交按钮背景色改为 #cfe9d5，圆角改为 8px。测验说明保留原外观，文本框和按钮几何不变，特别保留等待及成功状态转换。
+local_style,F44-S1,F44,local_style,在联系人编辑器里区分保存与重置。Save 按钮背景色改为 #235641，文字或图标色改为 #ffffff，圆角改为 7px；Email 字段的标签容器底色背景色改为 #edf8ef。Reset 按钮、Name 标签和联系人列表外观保留。保持位置尺寸、保存与重置行为。
+local_style,F45-S1,F45,local_style,只强调新增待办的操作。Add Todo 按钮背景色改为 #18486d，文字或图标色改为 #ffffff，圆角改为 8px；待办输入框背景色改为 #edf6ff。All、Active、Completed 按钮和任务列表不改，保持全部位置尺寸及新增、切换和筛选。
+local_style,F46-S1,F46,local_style,只调整购物车内部的结算提示。Checkout 按钮背景色改为 #dae7f8，圆角改为 8px；Total 金额行文字或图标色改为 #17365f。所有商品 Add to cart 按钮外观不改。保持位置尺寸、加入购物车和结算行为。
+local_style,F47-S1,F47,local_style,只为订单摘要加上轻微的视觉区分。左侧订单摘要栏容器背景色改为 #eef6fb，圆角改为 10px。结算表单、步骤条和主题按钮都不改。保持各区位置尺寸、金额及前进返回行为。
+local_style,F48-S1,F48,local_style,只调整仪表盘页头的通知按钮。Open notifications 图标按钮背景色改为 #e3efff，文字或图标色改为 #154473，圆角改为 10px。搜索框、左侧产品选择器、卡片和图表都不动，保持各区位置尺寸和产品切换。

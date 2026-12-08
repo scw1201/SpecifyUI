@@ -1,0 +1,24 @@
+{
+  "Page_Composition": {
+    "Sections": [
+      {
+        "Data_Section_Id": "checkout-theme"
+      },
+      {
+        "Data_Section_Id": "checkout-summary"
+      },
+      {
+        "Data_Section_Id": "checkout-main"
+      },
+      {
+        "Data_Section_Id": "checkout-stepper"
+      },
+      {
+        "Data_Section_Id": "checkout-content"
+      },
+      {
+        "Data_Section_Id": "checkout-actions"
+      }
+    ]
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "F37": {
+    "rendered": true,
+    "stable": true,
+    "interaction": true,
+    "errors": [],
+    "blockedExternal": [],
+    "missing": [],
+    "duplicates": [],
+    "horizontalOverflow": false,
+    "charts": {},
+    "tables": {
+      "product-table": 6
+    },
+    "sectionRects": {
+      "search-form": {
+        "x": 5,
+        "y": 5,
+        "width": 1430,
+        "height": 50,
+        "count": 1
+      },
+      "query-input": {
+        "x": 5,
+        "y": 7,
+        "width": 153,
+        "height": 21,
+        "count": 1
+      },
+      "stock-choice": {
+        "x": 5,
+        "y": 33,
+        "width": 1430,
+        "height": 22,
+        "count": 1
+      },
+      "product-table": {
+        "x": 5,
+        "y": 60,
+        "width": 145.265625,
+        "height": 266,
+        "count": 1
+      }
+    },
+    "ready": true
+  },
+  "F38": {
+    "rendered": true,
+    "stable": true,
+    "interaction": true,
+    "errors": [],
+    "blockedExternal": [],
+    "missing": [],
+    "duplicates": [],
+    "horizontalOverflow": false,
+    "charts": {},
+    "tables": {},
+    "sectionRects": {
+      "contacts-panel": {
+        "x": 0,
+        "y": 0,
+        "width": 110,
+        "height": 117,
+        "count": 1
+      },
+      "compose-panel": {
+        "x": 110,
+        "y": 0,
+        "width": 182,
+        "height": 184,
+        "count": 1
+      },
+      "message-field": {
+        "x": 110,
+        "y": 0,
+        "width": 182,
+        "height": 156,
+        "count": 1
+      },
+      "send-action": {
+        "x": 110,
+        "y": 163,
+        "width": 165.125,
+        "height": 21,
+        "count": 1
+      }
+    },
+    "ready": true
+  },
+  "F39": {
+    "rendered": true,
+    "stable": true,
+    "interaction": true,
+    "errors": [],
+    "blockedExternal": [],
+    "missing": [],
+    "duplicates": [],
+    "horizontalOverflow": false,
+    "charts": {},
+    "tables": {},
+    "sectionRects": {
+      "inbox-heading": {
+        "x": 0,
+        "y": 19.90625,
+        "width": 1440,
+        "height": 33,
+        "count": 1
+      },
+      "inbox-list": {
+        "x": 0,
+        "y": 72.8125,
+        "width": 1440,
+        "height": 147,
+        "count": 1
+      },
+      "inbox-divider": {
+        "x": 40,
+        "y": 179.8125,
+        "width": 1400,
+        "height": 2,
+        "count": 1
+      },
+      "selected-status": {
+        "x": 40,
+        "y": 197.8125,
+        "width": 1400,
+        "height": 22,
+        "count": 1
+      }
+    },
+    "ready": true
+  },
+  "F40": {
+    "rendered": true,
+    "stable": true,
+    "interaction": true,
+    "errors": [],
+    "blockedExternal": [],
+    "missing": [],
+    "duplicates": [],
+    "horizontalOverflow": false,
+    "charts": {},
+    "tables": {},
+    "sectionRects": {
+      "art-heading": {
+        "x": 0,
+        "y": 21.4375,
+        "width": 1440,
+        "height": 45,
+        "count": 1
+      },
+      "my-art": {
+        "x": 0,
+        "y": 87.875,
+        "width": 1440,
+        "height": 118.90625,
+        "count": 1
+      },
+      "my-art-heading": {
+        "x": 0,
+        "y": 87.875,
+        "width": 1440,
+        "height": 33,
+        "count": 1
+      },
+      "my-art-list": {
+        "x": 0,
+        "y": 140.78125,
+        "width": 1440,
+        "height": 66,
+        "count": 1
+      },
+      "your-art": {
+        "x": 0,
+        "y": 226.6875,
+        "width": 1440,
+        "height": 118.90625,
+        "count": 1
+      },
+      "your-art-heading": {
+        "x": 0,
+        "y": 226.6875,
+        "width": 1440,
+        "height": 33,
+        "count": 1
+      },
+      "your-art-list": {
+        "x": 0,
+        "y": 279.59375,
+        "width": 1440,
+        "height": 66,
+        "count": 1
+      }
+    },
+    "ready": true
+  },
+  "F41": {
+    "rendered": true,
+    "stable": true,
+    "interaction": true,
+    "errors": [],
+    "blockedExternal": [],
+    "missing": [],
+    "duplicates": [],
+    "horizontalOverflow": false,
+    "charts": {},
+    "tables": {},
+    "sectionRects": {
+      "city-heading": {
+        "x": 0,
+        "y": 19.90625,
+        "width": 1440,
+        "height": 33,
+        "count": 1
+      },
+      "about-panel": {
+        "x": 0,
+        "y": 72.8125,
+        "width": 1440,
+        "height": 85,
+        "count": 1
+      },
+      "about-panel-heading": {
+        "x": 11,
+        "y": 88.8125,
+        "width": 1418,
+        "height": 26,
+        "count": 1
+      },
+      "about-panel-body": {
+        "x": 11,
+        "y": 119.8125,
+        "width": 1418,
+        "height": 22,
+        "count": 1
+      },
+      "name-panel": {
+        "x": 0,
+        "y": 157.8125,
+        "width": 1440,
+        "height": 81,
+        "count": 1
+      },
+      "name-panel-heading": {
+        "x": 11,
+        "y": 173.8125,
+        "width": 1418,
+        "height": 26,
+        "count": 1
+      }
+    },
+    "ready": true
+  },
+  "F42": {
+    "rendered": true,
+    "stable": true,
+    "interaction": true,
+    "errors": [],
+    "blockedExternal": [],
+    "missing": [],
+    "duplicates": [],
+    "horizontalOverflow": false,
+    "charts": {},
+    "tables": {},
+    "sectionRects": {
+      "task-heading": {
+        "x": 0,
+        "y": 21.4375,
+        "width": 1440,
+        "height": 45,
+        "count": 1
+      },
+      "task-controls": {
+        "x": 0,
+        "y": 87.875,
+        "width": 1440,
+        "height": 31,
+        "count": 1
+      },
+      "task-input": {
+        "x": 0,
+        "y": 92.875,
+        "width": 153,
+        "height": 21,
+        "count": 1
+      },
+      "add-task": {
+        "x": 158,
+        "y": 92.875,
+        "width": 39.71875,
+        "height": 21,
+        "count": 1
+      },
+      "task-list": {
+        "x": 0,
+        "y": 118.875,
+        "width": 1440,
+        "height": 93,
+        "count": 1
+      }
+    },
+    "ready": true
+  },
+  "F43": {
+    "rendered": true,
+    "stable": true,
+    "interaction": true,
+    "errors": [],
+    "blockedExternal": [],
+    "missing": [],
+    "duplicates": [],
+    "horizontalOverflow": false,
+    "charts": {},
+    "tables": {},
+    "sectionRects": {
+      "quiz-intro": {
+        "x": 0,
+        "y": 19.90625,
+        "width": 1440,
+        "height": 74.90625,
+        "count": 1
+      },
+      "quiz-heading": {
+        "x": 0,
+        "y": 19.90625,
+        "width": 1440,
+        "height": 33,
+        "count": 1
+      },
+      "quiz-form": {
+        "x": 0,
+        "y": 110.8125,
+        "width": 1440,
+        "height": 64,
+        "count": 1
+      },
+      "quiz-answer": {
+        "x": 0,
+        "y": 110.8125,
+        "width": 182,
+        "height": 36,
+        "count": 1
+      },
+      "quiz-submit": {
+        "x": 0,
+        "y": 153.8125,
+        "width": 57.5,
+        "height": 21,
+        "count": 1
+      }
+    },
+    "ready": true
+  },
+  "F44": {
+    "rendered": true,
+    "stable": true,
+    "interaction": true,
+    "errors": [],
+    "blockedExternal": [],
+    "missing": [],
+    "duplicates": [],
+    "horizontalOverflow": false,
+    "charts": {},
+    "tables": {},
+    "sectionRects": {
+      "contact-list": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 49,
+        "count": 1
+      },
+      "contact-divider": {
+        "x": 0,
+        "y": 57,
+        "width": 1440,
+        "height": 2,
+        "count": 1
+      },
+      "contact-editor": {
+        "x": 0,
+        "y": 69,
+        "width": 1440,
+        "height": 99,
+        "count": 1
+      },
+      "name-field": {
+        "x": 0,
+        "y": 69,
+        "width": 1440,
+        "height": 23,
+        "count": 1
+      },
+      "email-field": {
+        "x": 0,
+        "y": 102,
+        "width": 1440,
+        "height": 23,
+        "count": 1
+      },
+      "save-contact": {
+        "x": 0,
+        "y": 137,
+        "width": 46.390625,
+        "height": 21,
+        "count": 1
+      },
+      "reset-contact": {
+        "x": 56.390625,
+        "y": 137,
+        "width": 50.828125,
+        "height": 21,
+        "count": 1
+      }
+    },
+    "ready": true
+  }
+}

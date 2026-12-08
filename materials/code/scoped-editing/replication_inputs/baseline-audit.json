@@ -1,0 +1,300 @@
+{
+  "F45": {
+    "rendered": true,
+    "stable": true,
+    "interaction": true,
+    "errors": [],
+    "blockedExternal": [],
+    "missing": [],
+    "duplicates": [],
+    "horizontalOverflow": false,
+    "charts": {},
+    "tables": {},
+    "sectionRects": {
+      "todos-create": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 23,
+        "count": 1
+      },
+      "todos-form": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 23,
+        "count": 1
+      },
+      "todos-input": {
+        "x": 0,
+        "y": 2,
+        "width": 153,
+        "height": 21,
+        "count": 1
+      },
+      "todos-submit": {
+        "x": 153,
+        "y": 2,
+        "width": 72.09375,
+        "height": 21,
+        "count": 1
+      },
+      "todos-list": {
+        "x": 0,
+        "y": 39,
+        "width": 1440,
+        "height": 66,
+        "count": 1
+      },
+      "todos-filters": {
+        "x": 0,
+        "y": 121,
+        "width": 1440,
+        "height": 23,
+        "count": 1
+      }
+    },
+    "ready": true
+  },
+  "F46": {
+    "rendered": true,
+    "stable": true,
+    "interaction": true,
+    "errors": [],
+    "blockedExternal": [],
+    "missing": [],
+    "duplicates": [],
+    "horizontalOverflow": false,
+    "charts": {},
+    "tables": {},
+    "sectionRects": {
+      "shop-title": {
+        "x": 0,
+        "y": 19.90625,
+        "width": 1440,
+        "height": 33,
+        "count": 1
+      },
+      "shop-products": {
+        "x": 0,
+        "y": 93.53125,
+        "width": 1440,
+        "height": 219.71875,
+        "count": 1
+      },
+      "shop-products-heading": {
+        "x": 0,
+        "y": 93.53125,
+        "width": 1440,
+        "height": 26,
+        "count": 1
+      },
+      "shop-inventory": {
+        "x": 0,
+        "y": 138.25,
+        "width": 1440,
+        "height": 175,
+        "count": 1
+      },
+      "shop-cart": {
+        "x": 0,
+        "y": 353.96875,
+        "width": 1440,
+        "height": 143.71875,
+        "count": 1
+      },
+      "shop-cart-heading": {
+        "x": 0,
+        "y": 353.96875,
+        "width": 1440,
+        "height": 26,
+        "count": 1
+      },
+      "shop-cart-items": {
+        "x": 0,
+        "y": 398.6875,
+        "width": 1440,
+        "height": 22,
+        "count": 1
+      },
+      "shop-total": {
+        "x": 0,
+        "y": 436.6875,
+        "width": 1440,
+        "height": 22,
+        "count": 1
+      },
+      "shop-checkout": {
+        "x": 0,
+        "y": 476.6875,
+        "width": 72.328125,
+        "height": 21,
+        "count": 1
+      }
+    },
+    "ready": true
+  },
+  "F47": {
+    "rendered": true,
+    "stable": true,
+    "interaction": true,
+    "errors": [],
+    "blockedExternal": [],
+    "missing": [],
+    "duplicates": [],
+    "horizontalOverflow": false,
+    "charts": {},
+    "tables": {},
+    "sectionRects": {
+      "checkout-theme": {
+        "x": 1388,
+        "y": 16,
+        "width": 36,
+        "height": 36,
+        "count": 1
+      },
+      "checkout-summary": {
+        "x": 0,
+        "y": 0,
+        "width": 479.984375,
+        "height": 1000,
+        "count": 1
+      },
+      "checkout-main": {
+        "x": 479.984375,
+        "y": 0,
+        "width": 959.984375,
+        "height": 1000,
+        "count": 1
+      },
+      "checkout-stepper": {
+        "x": 559.984375,
+        "y": 128,
+        "width": 600,
+        "height": 40,
+        "count": 1
+      },
+      "checkout-content": {
+        "x": 559.984375,
+        "y": 232,
+        "width": 600,
+        "height": 480.625,
+        "count": 1
+      },
+      "checkout-actions": {
+        "x": 559.984375,
+        "y": 752.625,
+        "width": 600,
+        "height": 139.375,
+        "count": 1
+      }
+    },
+    "ready": true
+  },
+  "F48": {
+    "rendered": true,
+    "stable": true,
+    "interaction": true,
+    "errors": [],
+    "blockedExternal": [],
+    "missing": [],
+    "duplicates": [],
+    "horizontalOverflow": false,
+    "charts": {},
+    "tables": {},
+    "sectionRects": {
+      "dashboard-header": {
+        "x": 264,
+        "y": 0,
+        "width": 1152,
+        "height": 48,
+        "count": 1
+      },
+      "dashboard-actions": {
+        "x": 982.78125,
+        "y": 12,
+        "width": 433.21875,
+        "height": 36,
+        "count": 1
+      },
+      "dashboard-search": {
+        "x": 982.78125,
+        "y": 12,
+        "width": 209.984375,
+        "height": 36,
+        "count": 1
+      },
+      "dashboard-notifications": {
+        "x": 1336,
+        "y": 12,
+        "width": 36,
+        "height": 36,
+        "count": 1
+      },
+      "dashboard-main": {
+        "x": 240,
+        "y": 0,
+        "width": 1200,
+        "height": 1745.359375,
+        "count": 1
+      },
+      "dashboard-data": {
+        "x": 264,
+        "y": 64,
+        "width": 1152,
+        "height": 1641.359375,
+        "count": 1
+      },
+      "dashboard-overview-label": {
+        "x": 264,
+        "y": 64,
+        "width": 1152,
+        "height": 28.796875,
+        "count": 1
+      },
+      "dashboard-overview": {
+        "x": 264,
+        "y": 108.796875,
+        "width": 1152,
+        "height": 559.625,
+        "count": 1
+      },
+      "dashboard-sessions": {
+        "x": 264,
+        "y": 301.65625,
+        "width": 568,
+        "height": 366.765625,
+        "count": 1
+      },
+      "dashboard-pageviews": {
+        "x": 848,
+        "y": 301.65625,
+        "width": 568,
+        "height": 366.765625,
+        "count": 1
+      },
+      "dashboard-details-label": {
+        "x": 264,
+        "y": 684.421875,
+        "width": 1152,
+        "height": 28.796875,
+        "count": 1
+      },
+      "dashboard-details": {
+        "x": 264,
+        "y": 729.21875,
+        "width": 1152,
+        "height": 892.125,
+        "count": 1
+      },
+      "dashboard-app-selector": {
+        "x": 12,
+        "y": 16,
+        "width": 215,
+        "height": 56,
+        "count": 1
+      }
+    },
+    "ready": true
+  }
+}

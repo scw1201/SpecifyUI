@@ -1,0 +1,865 @@
+{
+  "F37-G1": {
+    "fixed": [],
+    "unchanged": [],
+    "edited": [
+      "search-form",
+      "product-table"
+    ],
+    "checks": [
+      [
+        "split",
+        "search-form",
+        "product-table",
+        0.3333333333333333,
+        24
+      ],
+      [
+        "domOrder",
+        [
+          "search-form",
+          "product-table"
+        ]
+      ]
+    ]
+  },
+  "F37-G2": {
+    "fixed": [],
+    "unchanged": [
+      "query-input",
+      "stock-choice"
+    ],
+    "edited": [
+      "product-table",
+      "search-form"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "product-table",
+          "search-form"
+        ]
+      ],
+      [
+        "above",
+        "product-table",
+        "search-form"
+      ],
+      [
+        "domOrder",
+        [
+          "query-input",
+          "stock-choice"
+        ]
+      ],
+      [
+        "inside",
+        "search-form",
+        [
+          "query-input",
+          "stock-choice"
+        ]
+      ]
+    ]
+  },
+  "F37-R1": {
+    "fixed": [],
+    "unchanged": [
+      "product-table"
+    ],
+    "edited": [
+      "search-form",
+      "stock-choice",
+      "query-input"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "stock-choice",
+          "query-input"
+        ]
+      ],
+      [
+        "above",
+        "stock-choice",
+        "query-input"
+      ],
+      [
+        "inside",
+        "search-form",
+        [
+          "stock-choice",
+          "query-input"
+        ]
+      ],
+      [
+        "gapY",
+        "stock-choice",
+        "query-input",
+        12
+      ]
+    ]
+  },
+  "F38-G1": {
+    "fixed": [],
+    "unchanged": [],
+    "edited": [
+      "contacts-panel",
+      "compose-panel"
+    ],
+    "checks": [
+      [
+        "split",
+        "contacts-panel",
+        "compose-panel",
+        0.25,
+        20
+      ],
+      [
+        "domOrder",
+        [
+          "contacts-panel",
+          "compose-panel"
+        ]
+      ]
+    ]
+  },
+  "F38-G2": {
+    "fixed": [],
+    "unchanged": [],
+    "edited": [
+      "contacts-panel",
+      "compose-panel",
+      "send-action",
+      "message-field"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "contacts-panel",
+          "send-action"
+        ]
+      ],
+      [
+        "above",
+        "contacts-panel",
+        "send-action"
+      ],
+      [
+        "column",
+        [
+          "contacts-panel",
+          "send-action",
+          "compose-panel"
+        ]
+      ],
+      [
+        "domOrder",
+        [
+          "contacts-panel",
+          "send-action",
+          "compose-panel"
+        ]
+      ]
+    ],
+    "transfers": [
+      {
+        "node": "send-action",
+        "to": null,
+        "from": "compose-panel"
+      }
+    ]
+  },
+  "F38-R1": {
+    "fixed": [
+      "contacts-panel"
+    ],
+    "unchanged": [],
+    "edited": [
+      "compose-panel",
+      "send-action",
+      "message-field"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "send-action",
+          "message-field"
+        ]
+      ],
+      [
+        "above",
+        "send-action",
+        "message-field"
+      ],
+      [
+        "inside",
+        "compose-panel",
+        [
+          "send-action",
+          "message-field"
+        ]
+      ],
+      [
+        "gapY",
+        "send-action",
+        "message-field",
+        16
+      ]
+    ]
+  },
+  "F39-G1": {
+    "fixed": [],
+    "unchanged": [],
+    "edited": [
+      "inbox-heading",
+      "inbox-list"
+    ],
+    "checks": [
+      [
+        "split",
+        "inbox-heading",
+        "inbox-list",
+        0.25,
+        24
+      ],
+      [
+        "domOrder",
+        [
+          "inbox-heading",
+          "inbox-list"
+        ]
+      ]
+    ]
+  },
+  "F39-G2": {
+    "fixed": [
+      "inbox-heading"
+    ],
+    "unchanged": [],
+    "edited": [
+      "selected-status",
+      "inbox-list"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "inbox-heading",
+          "selected-status"
+        ]
+      ],
+      [
+        "above",
+        "inbox-heading",
+        "selected-status"
+      ],
+      [
+        "column",
+        [
+          "inbox-heading",
+          "selected-status",
+          "inbox-list"
+        ]
+      ],
+      [
+        "domOrder",
+        [
+          "inbox-heading",
+          "selected-status",
+          "inbox-list"
+        ]
+      ],
+      [
+        "inside",
+        "inbox-list",
+        [
+          "inbox-divider"
+        ]
+      ]
+    ],
+    "transfers": [
+      {
+        "node": "selected-status",
+        "to": null,
+        "from": "inbox-list"
+      }
+    ]
+  },
+  "F39-R1": {
+    "fixed": [
+      "inbox-heading"
+    ],
+    "unchanged": [],
+    "edited": [
+      "inbox-list",
+      "selected-status",
+      "inbox-divider"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "selected-status",
+          "inbox-divider"
+        ]
+      ],
+      [
+        "above",
+        "selected-status",
+        "inbox-divider"
+      ],
+      [
+        "inside",
+        "inbox-list",
+        [
+          "selected-status",
+          "inbox-divider"
+        ]
+      ],
+      [
+        "gapY",
+        "selected-status",
+        "inbox-divider",
+        12
+      ]
+    ]
+  },
+  "F40-G1": {
+    "fixed": [
+      "art-heading"
+    ],
+    "unchanged": [],
+    "edited": [
+      "my-art",
+      "your-art"
+    ],
+    "checks": [
+      [
+        "split",
+        "my-art",
+        "your-art",
+        0.4,
+        24
+      ],
+      [
+        "domOrder",
+        [
+          "my-art",
+          "your-art"
+        ]
+      ],
+      [
+        "belowAll",
+        [
+          "art-heading"
+        ],
+        [
+          "my-art",
+          "your-art"
+        ]
+      ]
+    ]
+  },
+  "F40-G2": {
+    "fixed": [
+      "art-heading"
+    ],
+    "unchanged": [
+      "your-art",
+      "my-art"
+    ],
+    "edited": [
+      "your-art",
+      "my-art"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "your-art",
+          "my-art"
+        ]
+      ],
+      [
+        "above",
+        "your-art",
+        "my-art"
+      ],
+      [
+        "above",
+        "art-heading",
+        "your-art"
+      ]
+    ]
+  },
+  "F40-R1": {
+    "fixed": [
+      "art-heading"
+    ],
+    "unchanged": [
+      "your-art"
+    ],
+    "edited": [
+      "my-art",
+      "my-art-list",
+      "my-art-heading"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "my-art-list",
+          "my-art-heading"
+        ]
+      ],
+      [
+        "above",
+        "my-art-list",
+        "my-art-heading"
+      ],
+      [
+        "inside",
+        "my-art",
+        [
+          "my-art-list",
+          "my-art-heading"
+        ]
+      ],
+      [
+        "gapY",
+        "my-art-list",
+        "my-art-heading",
+        12
+      ]
+    ]
+  },
+  "F41-G1": {
+    "fixed": [
+      "city-heading"
+    ],
+    "unchanged": [],
+    "edited": [
+      "about-panel",
+      "name-panel"
+    ],
+    "checks": [
+      [
+        "split",
+        "about-panel",
+        "name-panel",
+        0.6666666666666666,
+        24
+      ],
+      [
+        "domOrder",
+        [
+          "about-panel",
+          "name-panel"
+        ]
+      ],
+      [
+        "belowAll",
+        [
+          "city-heading"
+        ],
+        [
+          "about-panel",
+          "name-panel"
+        ]
+      ]
+    ]
+  },
+  "F41-G2": {
+    "fixed": [
+      "city-heading"
+    ],
+    "unchanged": [
+      "name-panel",
+      "about-panel"
+    ],
+    "edited": [
+      "name-panel",
+      "about-panel"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "name-panel",
+          "about-panel"
+        ]
+      ],
+      [
+        "above",
+        "name-panel",
+        "about-panel"
+      ],
+      [
+        "above",
+        "city-heading",
+        "name-panel"
+      ]
+    ]
+  },
+  "F41-R1": {
+    "fixed": [
+      "city-heading"
+    ],
+    "unchanged": [
+      "name-panel"
+    ],
+    "edited": [
+      "about-panel",
+      "about-panel-body",
+      "about-panel-heading"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "about-panel-body",
+          "about-panel-heading"
+        ]
+      ],
+      [
+        "above",
+        "about-panel-body",
+        "about-panel-heading"
+      ],
+      [
+        "inside",
+        "about-panel",
+        [
+          "about-panel-body",
+          "about-panel-heading"
+        ]
+      ],
+      [
+        "gapY",
+        "about-panel-body",
+        "about-panel-heading",
+        12
+      ]
+    ]
+  },
+  "F42-G1": {
+    "fixed": [
+      "task-heading"
+    ],
+    "unchanged": [],
+    "edited": [
+      "task-controls",
+      "task-list"
+    ],
+    "checks": [
+      [
+        "split",
+        "task-controls",
+        "task-list",
+        0.3333333333333333,
+        24
+      ],
+      [
+        "domOrder",
+        [
+          "task-controls",
+          "task-list"
+        ]
+      ],
+      [
+        "belowAll",
+        [
+          "task-heading"
+        ],
+        [
+          "task-controls",
+          "task-list"
+        ]
+      ]
+    ]
+  },
+  "F42-G2": {
+    "fixed": [
+      "task-heading"
+    ],
+    "unchanged": [
+      "task-list",
+      "task-controls"
+    ],
+    "edited": [
+      "task-list",
+      "task-controls"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "task-list",
+          "task-controls"
+        ]
+      ],
+      [
+        "above",
+        "task-list",
+        "task-controls"
+      ],
+      [
+        "above",
+        "task-heading",
+        "task-list"
+      ]
+    ]
+  },
+  "F42-R1": {
+    "fixed": [
+      "task-heading"
+    ],
+    "unchanged": [
+      "task-list"
+    ],
+    "edited": [
+      "task-controls",
+      "add-task",
+      "task-input"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "add-task",
+          "task-input"
+        ]
+      ],
+      [
+        "above",
+        "add-task",
+        "task-input"
+      ],
+      [
+        "inside",
+        "task-controls",
+        [
+          "add-task",
+          "task-input"
+        ]
+      ],
+      [
+        "gapY",
+        "add-task",
+        "task-input",
+        12
+      ]
+    ]
+  },
+  "F43-G1": {
+    "fixed": [],
+    "unchanged": [],
+    "edited": [
+      "quiz-intro",
+      "quiz-form"
+    ],
+    "checks": [
+      [
+        "split",
+        "quiz-intro",
+        "quiz-form",
+        0.4,
+        24
+      ],
+      [
+        "domOrder",
+        [
+          "quiz-intro",
+          "quiz-form"
+        ]
+      ]
+    ]
+  },
+  "F43-G2": {
+    "fixed": [],
+    "unchanged": [
+      "quiz-form",
+      "quiz-intro"
+    ],
+    "edited": [
+      "quiz-form",
+      "quiz-intro"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "quiz-form",
+          "quiz-intro"
+        ]
+      ],
+      [
+        "above",
+        "quiz-form",
+        "quiz-intro"
+      ]
+    ]
+  },
+  "F43-R1": {
+    "fixed": [
+      "quiz-intro"
+    ],
+    "unchanged": [],
+    "edited": [
+      "quiz-form",
+      "quiz-submit",
+      "quiz-answer"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "quiz-submit",
+          "quiz-answer"
+        ]
+      ],
+      [
+        "above",
+        "quiz-submit",
+        "quiz-answer"
+      ],
+      [
+        "inside",
+        "quiz-form",
+        [
+          "quiz-submit",
+          "quiz-answer"
+        ]
+      ],
+      [
+        "gapY",
+        "quiz-submit",
+        "quiz-answer",
+        12
+      ]
+    ]
+  },
+  "F44-G1": {
+    "fixed": [],
+    "unchanged": [],
+    "edited": [
+      "contact-list",
+      "contact-editor"
+    ],
+    "checks": [
+      [
+        "split",
+        "contact-list",
+        "contact-editor",
+        0.3333333333333333,
+        24
+      ],
+      [
+        "domOrder",
+        [
+          "contact-list",
+          "contact-editor"
+        ]
+      ]
+    ]
+  },
+  "F44-G2": {
+    "fixed": [
+      "contact-list"
+    ],
+    "unchanged": [],
+    "edited": [
+      "reset-contact",
+      "contact-editor",
+      "contact-divider"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "contact-list",
+          "reset-contact"
+        ]
+      ],
+      [
+        "above",
+        "contact-list",
+        "reset-contact"
+      ],
+      [
+        "column",
+        [
+          "contact-list",
+          "reset-contact",
+          "contact-editor"
+        ]
+      ],
+      [
+        "domOrder",
+        [
+          "contact-list",
+          "reset-contact",
+          "contact-editor"
+        ]
+      ],
+      [
+        "inside",
+        "contact-editor",
+        [
+          "save-contact"
+        ]
+      ]
+    ],
+    "transfers": [
+      {
+        "node": "reset-contact",
+        "to": null,
+        "from": "contact-editor"
+      }
+    ]
+  },
+  "F44-R1": {
+    "fixed": [
+      "contact-list"
+    ],
+    "unchanged": [],
+    "edited": [
+      "contact-editor",
+      "email-field",
+      "name-field"
+    ],
+    "checks": [
+      [
+        "domOrder",
+        [
+          "email-field",
+          "name-field"
+        ]
+      ],
+      [
+        "above",
+        "email-field",
+        "name-field"
+      ],
+      [
+        "inside",
+        "contact-editor",
+        [
+          "email-field",
+          "name-field"
+        ]
+      ],
+      [
+        "gapY",
+        "email-field",
+        "name-field",
+        12
+      ]
+    ]
+  }
+}

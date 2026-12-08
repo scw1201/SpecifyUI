@@ -1,0 +1,464 @@
+{
+  "F45-G1": {
+    "checks": [
+      [
+        "domOrder",
+        [
+          "todos-create",
+          "todos-list"
+        ]
+      ],
+      [
+        "split",
+        "todos-create",
+        "todos-list",
+        0.3333333333333333,
+        24
+      ],
+      [
+        "belowAll",
+        [
+          "todos-create",
+          "todos-list"
+        ],
+        [
+          "todos-filters"
+        ]
+      ]
+    ],
+    "edited": [
+      "todos-create",
+      "todos-list",
+      "todos-form"
+    ],
+    "fixed": [],
+    "unchanged": [
+      "todos-filters"
+    ],
+    "transfers": []
+  },
+  "F45-G2": {
+    "checks": [
+      [
+        "domOrder",
+        [
+          "todos-create",
+          "todos-submit"
+        ]
+      ],
+      [
+        "above",
+        "todos-create",
+        "todos-submit"
+      ],
+      [
+        "domOrder",
+        [
+          "todos-submit",
+          "todos-list"
+        ]
+      ],
+      [
+        "above",
+        "todos-submit",
+        "todos-list"
+      ],
+      [
+        "inside",
+        "todos-form",
+        [
+          "todos-input"
+        ]
+      ]
+    ],
+    "edited": [
+      "todos-create",
+      "todos-form",
+      "todos-submit"
+    ],
+    "fixed": [],
+    "unchanged": [
+      "todos-list",
+      "todos-filters"
+    ],
+    "transfers": [
+      {
+        "node": "todos-submit",
+        "from": "todos-form",
+        "to": null
+      }
+    ]
+  },
+  "F45-R1": {
+    "checks": [
+      [
+        "domOrder",
+        [
+          "todos-submit",
+          "todos-input"
+        ]
+      ],
+      [
+        "above",
+        "todos-submit",
+        "todos-input"
+      ],
+      [
+        "inside",
+        "todos-form",
+        [
+          "todos-submit",
+          "todos-input"
+        ]
+      ],
+      [
+        "gapY",
+        "todos-submit",
+        "todos-input",
+        16
+      ]
+    ],
+    "edited": [
+      "todos-create",
+      "todos-form",
+      "todos-submit",
+      "todos-input"
+    ],
+    "fixed": [],
+    "unchanged": [
+      "todos-list",
+      "todos-filters"
+    ],
+    "transfers": []
+  },
+  "F46-G1": {
+    "checks": [
+      [
+        "domOrder",
+        [
+          "shop-products",
+          "shop-cart"
+        ]
+      ],
+      [
+        "split",
+        "shop-products",
+        "shop-cart",
+        0.6666666666666666,
+        28
+      ],
+      [
+        "belowAll",
+        [
+          "shop-title"
+        ],
+        [
+          "shop-products",
+          "shop-cart"
+        ]
+      ]
+    ],
+    "edited": [
+      "shop-products",
+      "shop-cart"
+    ],
+    "fixed": [
+      "shop-title"
+    ],
+    "unchanged": [],
+    "transfers": []
+  },
+  "F46-G2": {
+    "checks": [
+      [
+        "domOrder",
+        [
+          "shop-cart",
+          "shop-products"
+        ]
+      ],
+      [
+        "above",
+        "shop-cart",
+        "shop-products"
+      ],
+      [
+        "above",
+        "shop-title",
+        "shop-cart"
+      ]
+    ],
+    "edited": [
+      "shop-cart",
+      "shop-products"
+    ],
+    "fixed": [
+      "shop-title"
+    ],
+    "unchanged": [
+      "shop-cart",
+      "shop-products"
+    ],
+    "transfers": []
+  },
+  "F46-R1": {
+    "checks": [
+      [
+        "domOrder",
+        [
+          "shop-checkout",
+          "shop-total"
+        ]
+      ],
+      [
+        "above",
+        "shop-checkout",
+        "shop-total"
+      ],
+      [
+        "inside",
+        "shop-cart",
+        [
+          "shop-checkout",
+          "shop-total"
+        ]
+      ],
+      [
+        "gapY",
+        "shop-checkout",
+        "shop-total",
+        12
+      ]
+    ],
+    "edited": [
+      "shop-cart",
+      "shop-checkout",
+      "shop-total"
+    ],
+    "fixed": [
+      "shop-title",
+      "shop-cart-heading"
+    ],
+    "unchanged": [
+      "shop-products"
+    ],
+    "transfers": []
+  },
+  "F47-G1": {
+    "checks": [
+      [
+        "domOrder",
+        [
+          "checkout-summary",
+          "checkout-main"
+        ]
+      ],
+      [
+        "split",
+        "checkout-summary",
+        "checkout-main",
+        0.4,
+        32
+      ]
+    ],
+    "edited": [
+      "checkout-summary",
+      "checkout-main",
+      "checkout-content",
+      "checkout-stepper",
+      "checkout-actions"
+    ],
+    "fixed": [
+      "checkout-theme"
+    ],
+    "unchanged": [],
+    "transfers": []
+  },
+  "F47-G2": {
+    "checks": [
+      [
+        "domOrder",
+        [
+          "checkout-main",
+          "checkout-summary"
+        ]
+      ],
+      [
+        "above",
+        "checkout-main",
+        "checkout-summary"
+      ]
+    ],
+    "edited": [
+      "checkout-main",
+      "checkout-summary",
+      "checkout-content",
+      "checkout-actions",
+      "checkout-stepper"
+    ],
+    "fixed": [
+      "checkout-theme"
+    ],
+    "unchanged": [],
+    "transfers": []
+  },
+  "F47-R1": {
+    "checks": [
+      [
+        "domOrder",
+        [
+          "checkout-actions",
+          "checkout-content"
+        ]
+      ],
+      [
+        "above",
+        "checkout-actions",
+        "checkout-content"
+      ],
+      [
+        "inside",
+        "checkout-main",
+        [
+          "checkout-actions",
+          "checkout-content"
+        ]
+      ],
+      [
+        "gapY",
+        "checkout-actions",
+        "checkout-content",
+        16
+      ],
+      [
+        "above",
+        "checkout-stepper",
+        "checkout-actions"
+      ]
+    ],
+    "edited": [
+      "checkout-main",
+      "checkout-actions",
+      "checkout-content"
+    ],
+    "fixed": [
+      "checkout-theme"
+    ],
+    "unchanged": [
+      "checkout-summary",
+      "checkout-stepper"
+    ],
+    "transfers": []
+  },
+  "F48-G1": {
+    "checks": [
+      [
+        "domOrder",
+        [
+          "dashboard-sessions",
+          "dashboard-pageviews"
+        ]
+      ],
+      [
+        "split",
+        "dashboard-sessions",
+        "dashboard-pageviews",
+        0.3333333333333333,
+        20
+      ],
+      [
+        "inside",
+        "dashboard-overview",
+        [
+          "dashboard-sessions",
+          "dashboard-pageviews"
+        ]
+      ]
+    ],
+    "edited": [
+      "dashboard-main",
+      "dashboard-data",
+      "dashboard-overview",
+      "dashboard-sessions",
+      "dashboard-pageviews"
+    ],
+    "fixed": [],
+    "unchanged": [
+      "dashboard-details",
+      "dashboard-header"
+    ],
+    "transfers": []
+  },
+  "F48-G2": {
+    "checks": [
+      [
+        "domOrder",
+        [
+          "dashboard-data",
+          "dashboard-header"
+        ]
+      ],
+      [
+        "above",
+        "dashboard-data",
+        "dashboard-header"
+      ]
+    ],
+    "edited": [
+      "dashboard-main",
+      "dashboard-data",
+      "dashboard-header"
+    ],
+    "fixed": [
+      "dashboard-app-selector"
+    ],
+    "unchanged": [
+      "dashboard-data",
+      "dashboard-header"
+    ],
+    "transfers": []
+  },
+  "F48-R1": {
+    "checks": [
+      [
+        "domOrder",
+        [
+          "dashboard-notifications",
+          "dashboard-search"
+        ]
+      ],
+      [
+        "above",
+        "dashboard-notifications",
+        "dashboard-search"
+      ],
+      [
+        "inside",
+        "dashboard-actions",
+        [
+          "dashboard-notifications",
+          "dashboard-search"
+        ]
+      ],
+      [
+        "gapY",
+        "dashboard-notifications",
+        "dashboard-search",
+        12
+      ]
+    ],
+    "edited": [
+      "dashboard-actions",
+      "dashboard-notifications",
+      "dashboard-search",
+      "dashboard-header"
+    ],
+    "fixed": [
+      "dashboard-app-selector"
+    ],
+    "unchanged": [
+      "dashboard-data"
+    ],
+    "transfers": []
+  }
+}

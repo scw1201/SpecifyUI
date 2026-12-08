@@ -1,0 +1,18 @@
+{
+  "Page_Composition": {
+    "Sections": [
+      {
+        "Data_Section_Id": "inbox-heading"
+      },
+      {
+        "Data_Section_Id": "inbox-list"
+      },
+      {
+        "Data_Section_Id": "inbox-divider"
+      },
+      {
+        "Data_Section_Id": "selected-status"
+      }
+    ]
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "nodes": {
+    "city-heading": {
+      "x": 0,
+      "y": 19.90625,
+      "width": 1440,
+      "height": 33,
+      "right": 1440,
+      "bottom": 52.90625,
+      "ancestors": [
+        1
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "about-panel": {
+      "x": 0,
+      "y": 72.8125,
+      "width": 1440,
+      "height": 85,
+      "right": 1440,
+      "bottom": 157.8125,
+      "ancestors": [
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 11,
+      "pr": 11
+    },
+    "about-panel-heading": {
+      "x": 11,
+      "y": 88.8125,
+      "width": 1418,
+      "height": 26,
+      "right": 1429,
+      "bottom": 114.8125,
+      "ancestors": [
+        3,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "about-panel-body": {
+      "x": 11,
+      "y": 119.8125,
+      "width": 1418,
+      "height": 22,
+      "right": 1429,
+      "bottom": 141.8125,
+      "ancestors": [
+        4,
+        2
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    },
+    "name-panel": {
+      "x": 0,
+      "y": 157.8125,
+      "width": 1440,
+      "height": 81,
+      "right": 1440,
+      "bottom": 238.8125,
+      "ancestors": [
+        5
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 11,
+      "pr": 11
+    },
+    "name-panel-heading": {
+      "x": 11,
+      "y": 173.8125,
+      "width": 1418,
+      "height": 26,
+      "right": 1429,
+      "bottom": 199.8125,
+      "ancestors": [
+        6,
+        5
+      ],
+      "num": 1,
+      "position": "static",
+      "pl": 0,
+      "pr": 0
+    }
+  },
+  "signatures": {
+    "city-heading": {
+      "texts": [
+        "Almaty, Kazakhstan"
+      ],
+      "controls": [],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "24px",
+        "700",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "about-panel": {
+      "texts": [
+        "About",
+        "With a population of about 2 million, Almaty is Kazakhstan's largest city. From 1929 to 1997, it was its capital city."
+      ],
+      "controls": [],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "solid",
+        "1px",
+        "rgb(170, 170, 170)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": [
+        [
+          "about-panel-heading",
+          11,
+          16,
+          1418,
+          26
+        ],
+        [
+          "about-panel-body",
+          11,
+          47,
+          1418,
+          22
+        ]
+      ]
+    },
+    "about-panel-heading": {
+      "texts": [
+        "About"
+      ],
+      "controls": [],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "18.72px",
+        "700",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "about-panel-body": {
+      "texts": [
+        "With a population of about 2 million, Almaty is Kazakhstan's largest city. From 1929 to 1997, it was its capital city."
+      ],
+      "controls": [],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    },
+    "name-panel": {
+      "texts": [
+        "Etymology",
+        "Show"
+      ],
+      "controls": [
+        [
+          "BUTTON",
+          "submit",
+          null,
+          "",
+          false,
+          false,
+          null,
+          null,
+          null,
+          null,
+          "Show"
+        ]
+      ],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "16px",
+        "400",
+        "normal",
+        "0px",
+        "solid",
+        "1px",
+        "rgb(170, 170, 170)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": [
+        [
+          "name-panel-heading",
+          11,
+          16,
+          1418,
+          26
+        ]
+      ]
+    },
+    "name-panel-heading": {
+      "texts": [
+        "Etymology"
+      ],
+      "controls": [],
+      "style": [
+        "block",
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "18.72px",
+        "700",
+        "normal",
+        "0px",
+        "none",
+        "0px",
+        "rgb(0, 0, 0)",
+        "none",
+        "start",
+        "1",
+        "visible"
+      ],
+      "internals": []
+    }
+  },
+  "geometry": {
+    "1": {
+      "x": 0,
+      "y": 19.90625,
+      "width": 1440,
+      "height": 33,
+      "right": 1440,
+      "bottom": 52.90625,
+      "pl": 0,
+      "pr": 0
+    },
+    "2": {
+      "x": 0,
+      "y": 72.8125,
+      "width": 1440,
+      "height": 85,
+      "right": 1440,
+      "bottom": 157.8125,
+      "pl": 11,
+      "pr": 11
+    },
+    "3": {
+      "x": 11,
+      "y": 88.8125,
+      "width": 1418,
+      "height": 26,
+      "right": 1429,
+      "bottom": 114.8125,
+      "pl": 0,
+      "pr": 0
+    },
+    "4": {
+      "x": 11,
+      "y": 119.8125,
+      "width": 1418,
+      "height": 22,
+      "right": 1429,
+      "bottom": 141.8125,
+      "pl": 0,
+      "pr": 0
+    },
+    "5": {
+      "x": 0,
+      "y": 157.8125,
+      "width": 1440,
+      "height": 81,
+      "right": 1440,
+      "bottom": 238.8125,
+      "pl": 11,
+      "pr": 11
+    },
+    "6": {
+      "x": 11,
+      "y": 173.8125,
+      "width": 1418,
+      "height": 26,
+      "right": 1429,
+      "bottom": 199.8125,
+      "pl": 0,
+      "pr": 0
+    }
+  },
+  "domOrder": [
+    "city-heading",
+    "about-panel",
+    "about-panel-heading",
+    "about-panel-body",
+    "name-panel",
+    "name-panel-heading"
+  ],
+  "horizontalOverflow": false,
+  "fixedPixels": {
+    "city-heading": [
+      0,
+      19,
+      1440,
+      34,
+      "d59e5943fad4d4691fb72aeae3b28deffdc787dbd32b6f8677257de4d0e8e412",
+      0
+    ]
+  },
+  "interaction": true
+}

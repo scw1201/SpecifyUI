@@ -1,0 +1,21 @@
+{
+  "Page_Composition": {
+    "Sections": [
+      {
+        "Data_Section_Id": "task-heading"
+      },
+      {
+        "Data_Section_Id": "task-controls"
+      },
+      {
+        "Data_Section_Id": "task-input"
+      },
+      {
+        "Data_Section_Id": "add-task"
+      },
+      {
+        "Data_Section_Id": "task-list"
+      }
+    ]
+  }
+}

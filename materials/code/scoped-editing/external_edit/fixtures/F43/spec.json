@@ -1,0 +1,21 @@
+{
+  "Page_Composition": {
+    "Sections": [
+      {
+        "Data_Section_Id": "quiz-intro"
+      },
+      {
+        "Data_Section_Id": "quiz-heading"
+      },
+      {
+        "Data_Section_Id": "quiz-form"
+      },
+      {
+        "Data_Section_Id": "quiz-answer"
+      },
+      {
+        "Data_Section_Id": "quiz-submit"
+      }
+    ]
+  }
+}

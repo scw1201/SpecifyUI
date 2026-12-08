@@ -1,0 +1,50 @@
+{
+  "react_layout": {
+    "executable_spec": {
+      "attempted": 24,
+      "rendered": 23,
+      "full_success": 21,
+      "target_attained": 21,
+      "unintended_change": 0
+    },
+    "natural_language_plan": {
+      "attempted": 24,
+      "rendered": 24,
+      "full_success": 17,
+      "target_attained": 18,
+      "unintended_change": 1
+    }
+  },
+  "redux_mui_layout": {
+    "executable_spec": {
+      "attempted": 12,
+      "rendered": 11,
+      "full_success": 10,
+      "target_attained": 11,
+      "unintended_change": 1
+    },
+    "natural_language_plan": {
+      "attempted": 12,
+      "rendered": 11,
+      "full_success": 5,
+      "target_attained": 6,
+      "unintended_change": 1
+    }
+  },
+  "local_style": {
+    "executable_spec": {
+      "attempted": 12,
+      "rendered": 12,
+      "full_success": 12,
+      "target_attained": 12,
+      "unintended_change": 0
+    },
+    "natural_language_plan": {
+      "attempted": 12,
+      "rendered": 12,
+      "full_success": 12,
+      "target_attained": 12,
+      "unintended_change": 0
+    }
+  }
+}

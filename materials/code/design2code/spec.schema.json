@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SpecifyUI SPEC",
+  "description": "Canonical public schema derived from the manuscript and archived SPEC structures.",
+  "type": "object",
+  "required": ["UI_Design_Specification", "Page_Composition"],
+  "additionalProperties": false,
+  "properties": {
+    "UI_Design_Specification": { "$ref": "#/$defs/globalSpecification" },
+    "Page_Composition": {
+      "type": "object",
+      "required": ["Sections"],
+      "additionalProperties": false,
+      "properties": {
+        "Sections": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/section" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "description": { "type": "string", "minLength": 1 },
+    "colorScheme": {
+      "oneOf": [
+        { "$ref": "#/$defs/description" },
+        {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": { "$ref": "#/$defs/description" }
+        }
+      ]
+    },
+    "globalSpecification": {
+      "type": "object",
+      "required": ["Layout_Structure", "Color_System", "Shape_Language", "Usage_Scenario"],
+      "additionalProperties": false,
+      "properties": {
+        "Layout_Structure": { "$ref": "#/$defs/description" },
+        "Color_System": { "$ref": "#/$defs/description" },
+        "Shape_Language": { "$ref": "#/$defs/description" },
+        "Usage_Scenario": { "$ref": "#/$defs/description" }
+      }
+    },
+    "section": {
+      "type": "object",
+      "required": [
+        "Section_Name", "Data_Section_Id", "Section_Position_on_Page",
+        "Component_Layout_in_Section", "Color_Scheme", "Contained_Components"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "Section_Name": { "$ref": "#/$defs/description" },
+        "Data_Section_Id": { "$ref": "#/$defs/description" },
+        "Section_Position_on_Page": { "$ref": "#/$defs/description" },
+        "Component_Layout_in_Section": { "$ref": "#/$defs/description" },
+        "Color_Scheme": { "$ref": "#/$defs/colorScheme" },
+        "Contained_Components": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/component" }
+        }
+      }
+    },
+    "component": {
+      "type": "object",
+      "required": ["Component_Type", "Data_Component_Id", "Function", "Component_Layout_Style", "Color_Scheme"],
+      "additionalProperties": false,
+      "properties": {
+        "Component_Type": { "$ref": "#/$defs/description" },
+        "Data_Component_Id": { "$ref": "#/$defs/description" },
+        "Function": { "$ref": "#/$defs/description" },
+        "Component_Layout_Style": { "$ref": "#/$defs/description" },
+        "Color_Scheme": { "$ref": "#/$defs/colorScheme" }
+      }
+    }
+  }
+}

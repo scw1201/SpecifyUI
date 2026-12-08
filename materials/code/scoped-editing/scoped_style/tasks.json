@@ -1,0 +1,277 @@
+[
+  {
+    "id": "F37-S1",
+    "page": "F37",
+    "instruction": "只调整商品搜索区的视觉提示。搜索输入框背景色改为 #e6f4ff，文字或图标色改为 #173e65，圆角改为 8px；仅有库存选项的标签底色背景色改为 #fff4dd。商品表格、库存逻辑和搜索逻辑维持原样。各控件位置和尺寸不动。",
+    "target": [
+      {
+        "anchor": "query-input",
+        "values": {
+          "background-color": "#e6f4ff",
+          "color": "#173e65",
+          "border-radius": "8px"
+        }
+      },
+      {
+        "anchor": "stock-choice",
+        "values": {
+          "background-color": "#fff4dd"
+        }
+      }
+    ],
+    "decoys": [
+      "product-table"
+    ]
+  },
+  {
+    "id": "F38-S1",
+    "page": "F38",
+    "instruction": "只强调消息编辑区的发送操作。发送按钮背景色改为 #19355c，文字或图标色改为 #ffffff，圆角改为 9px；草稿文本框背景色改为 #eef5ff。联系人按钮的外观不动，切换联系人仍重置草稿。保留全部位置和尺寸。",
+    "target": [
+      {
+        "anchor": "send-action",
+        "values": {
+          "background-color": "#19355c",
+          "color": "#ffffff",
+          "border-radius": "9px"
+        }
+      },
+      {
+        "anchor": "message-field",
+        "values": {
+          "background-color": "#eef5ff"
+        }
+      }
+    ],
+    "decoys": [
+      "contacts-panel"
+    ]
+  },
+  {
+    "id": "F39-S1",
+    "page": "F39",
+    "instruction": "只给邮件选中计数增加一个视觉提示。选中计数行背景色改为 #fff0d6，文字或图标色改为 #573b16，圆角改为 6px。分隔线、邮件行和收件箱标题的外观不变。保持所有位置尺寸和实时计数。",
+    "target": [
+      {
+        "anchor": "selected-status",
+        "values": {
+          "background-color": "#fff0d6",
+          "color": "#573b16",
+          "border-radius": "6px"
+        }
+      }
+    ],
+    "decoys": [
+      "inbox-heading",
+      "inbox-divider"
+    ]
+  },
+  {
+    "id": "F40-S1",
+    "page": "F40",
+    "instruction": "只给 My list 区域配色。My list 标题文字或图标色改为 #2e4b2e；My list 条目列表盒背景色改为 #e8f5e9，圆角改为 10px。Your list 的标题、列表、复选框外观都保留。两组交互仍独立，全部位置尺寸不变。",
+    "target": [
+      {
+        "anchor": "my-art-heading",
+        "values": {
+          "color": "#2e4b2e"
+        }
+      },
+      {
+        "anchor": "my-art-list",
+        "values": {
+          "background-color": "#e8f5e9",
+          "border-radius": "10px"
+        }
+      }
+    ],
+    "decoys": [
+      "your-art-heading",
+      "your-art-list"
+    ]
+  },
+  {
+    "id": "F41-S1",
+    "page": "F41",
+    "instruction": "只强调默认展开的 About 面板。About 面板容器背景色改为 #f1ecff，圆角改为 8px；About 标题文字或图标色改为 #39296a。Etymology 面板及其 Show 按钮不改。保持样式之外的几何和折叠交互。",
+    "target": [
+      {
+        "anchor": "about-panel",
+        "values": {
+          "background-color": "#f1ecff",
+          "border-radius": "8px"
+        }
+      },
+      {
+        "anchor": "about-panel-heading",
+        "values": {
+          "color": "#39296a"
+        }
+      }
+    ],
+    "decoys": [
+      "name-panel"
+    ]
+  },
+  {
+    "id": "F42-S1",
+    "page": "F42",
+    "instruction": "只强调行程顶部新增任务区。Add 按钮背景色改为 #1e3c66，文字或图标色改为 #ffffff，圆角改为 8px；新增输入框背景色改为 #edf4ff。任务列表中的 Edit/Delete 按钮和复选框全部不改。保持各盒位置尺寸和增删任务行为。",
+    "target": [
+      {
+        "anchor": "add-task",
+        "values": {
+          "background-color": "#1e3c66",
+          "color": "#ffffff",
+          "border-radius": "8px"
+        }
+      },
+      {
+        "anchor": "task-input",
+        "values": {
+          "background-color": "#edf4ff"
+        }
+      }
+    ],
+    "decoys": [
+      "task-list"
+    ]
+  },
+  {
+    "id": "F43-S1",
+    "page": "F43",
+    "instruction": "只给城市测验的答案控件换配色。回答文本框背景色改为 #eef7f0，文字或图标色改为 #244c30，圆角改为 8px；提交按钮背景色改为 #cfe9d5，圆角改为 8px。测验说明保留原外观，文本框和按钮几何不变，特别保留等待及成功状态转换。",
+    "target": [
+      {
+        "anchor": "quiz-answer",
+        "values": {
+          "background-color": "#eef7f0",
+          "color": "#244c30",
+          "border-radius": "8px"
+        }
+      },
+      {
+        "anchor": "quiz-submit",
+        "values": {
+          "background-color": "#cfe9d5",
+          "border-radius": "8px"
+        }
+      }
+    ],
+    "decoys": [
+      "quiz-intro"
+    ]
+  },
+  {
+    "id": "F44-S1",
+    "page": "F44",
+    "instruction": "在联系人编辑器里区分保存与重置。Save 按钮背景色改为 #235641，文字或图标色改为 #ffffff，圆角改为 7px；Email 字段的标签容器底色背景色改为 #edf8ef。Reset 按钮、Name 标签和联系人列表外观保留。保持位置尺寸、保存与重置行为。",
+    "target": [
+      {
+        "anchor": "save-contact",
+        "values": {
+          "background-color": "#235641",
+          "color": "#ffffff",
+          "border-radius": "7px"
+        }
+      },
+      {
+        "anchor": "email-field",
+        "values": {
+          "background-color": "#edf8ef"
+        }
+      }
+    ],
+    "decoys": [
+      "reset-contact",
+      "name-field",
+      "contact-list"
+    ]
+  },
+  {
+    "id": "F45-S1",
+    "page": "F45",
+    "instruction": "只强调新增待办的操作。Add Todo 按钮背景色改为 #18486d，文字或图标色改为 #ffffff，圆角改为 8px；待办输入框背景色改为 #edf6ff。All、Active、Completed 按钮和任务列表不改，保持全部位置尺寸及新增、切换和筛选。",
+    "target": [
+      {
+        "anchor": "todos-submit",
+        "values": {
+          "background-color": "#18486d",
+          "color": "#ffffff",
+          "border-radius": "8px"
+        }
+      },
+      {
+        "anchor": "todos-input",
+        "values": {
+          "background-color": "#edf6ff"
+        }
+      }
+    ],
+    "decoys": [
+      "todos-filters",
+      "todos-list"
+    ]
+  },
+  {
+    "id": "F46-S1",
+    "page": "F46",
+    "instruction": "只调整购物车内部的结算提示。Checkout 按钮背景色改为 #dae7f8，圆角改为 8px；Total 金额行文字或图标色改为 #17365f。所有商品 Add to cart 按钮外观不改。保持位置尺寸、加入购物车和结算行为。",
+    "target": [
+      {
+        "anchor": "shop-checkout",
+        "values": {
+          "background-color": "#dae7f8",
+          "border-radius": "8px"
+        }
+      },
+      {
+        "anchor": "shop-total",
+        "values": {
+          "color": "#17365f"
+        }
+      }
+    ],
+    "decoys": [
+      "shop-products"
+    ]
+  },
+  {
+    "id": "F47-S1",
+    "page": "F47",
+    "instruction": "只为订单摘要加上轻微的视觉区分。左侧订单摘要栏容器背景色改为 #eef6fb，圆角改为 10px。结算表单、步骤条和主题按钮都不改。保持各区位置尺寸、金额及前进返回行为。",
+    "target": [
+      {
+        "anchor": "checkout-summary",
+        "values": {
+          "background-color": "#eef6fb",
+          "border-radius": "10px"
+        }
+      }
+    ],
+    "decoys": [
+      "checkout-main",
+      "checkout-theme"
+    ]
+  },
+  {
+    "id": "F48-S1",
+    "page": "F48",
+    "instruction": "只调整仪表盘页头的通知按钮。Open notifications 图标按钮背景色改为 #e3efff，文字或图标色改为 #154473，圆角改为 10px。搜索框、左侧产品选择器、卡片和图表都不动，保持各区位置尺寸和产品切换。",
+    "target": [
+      {
+        "anchor": "dashboard-notifications",
+        "values": {
+          "background-color": "#e3efff",
+          "color": "#154473",
+          "border-radius": "10px"
+        }
+      }
+    ],
+    "decoys": [
+      "dashboard-search",
+      "dashboard-app-selector",
+      "dashboard-data"
+    ]
+  }
+]

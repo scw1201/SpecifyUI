@@ -1,0 +1,136 @@
+[
+  {
+    "id": "F37",
+    "title": "Product filtering",
+    "topic": "thinking-in-react",
+    "sandpack": 3,
+    "commit": "46a54e0592729712b7640308b53268e84fdc7c9f",
+    "probe": "query-input",
+    "action": "search",
+    "charts": [],
+    "tables": [
+      "product-table"
+    ]
+  },
+  {
+    "id": "F38",
+    "title": "Messenger",
+    "topic": "preserving-and-resetting-state",
+    "sandpack": 13,
+    "commit": "46a54e0592729712b7640308b53268e84fdc7c9f",
+    "probe": "message-field",
+    "action": "chat-reset",
+    "charts": [],
+    "tables": []
+  },
+  {
+    "id": "F39",
+    "title": "Inbox",
+    "topic": "choosing-the-state-structure",
+    "sandpack": 21,
+    "commit": "46a54e0592729712b7640308b53268e84fdc7c9f",
+    "probe": "inbox-list",
+    "action": "inbox-select",
+    "charts": [],
+    "tables": []
+  },
+  {
+    "id": "F40",
+    "title": "Art bucket lists",
+    "topic": "updating-arrays-in-state",
+    "sandpack": 9,
+    "commit": "46a54e0592729712b7640308b53268e84fdc7c9f",
+    "probe": "my-art",
+    "action": "dual-toggle",
+    "charts": [],
+    "tables": []
+  },
+  {
+    "id": "F41",
+    "title": "Accordion",
+    "topic": "sharing-state-between-components",
+    "sandpack": 3,
+    "commit": "46a54e0592729712b7640308b53268e84fdc7c9f",
+    "probe": "name-panel",
+    "action": "accordion-switch",
+    "charts": [],
+    "tables": []
+  },
+  {
+    "id": "F42",
+    "title": "Itinerary",
+    "topic": "extracting-state-logic-into-a-reducer",
+    "sandpack": 4,
+    "commit": "46a54e0592729712b7640308b53268e84fdc7c9f",
+    "probe": "task-input",
+    "action": "add-entry",
+    "charts": [],
+    "tables": []
+  },
+  {
+    "id": "F43",
+    "title": "Quiz",
+    "topic": "reacting-to-input-with-state",
+    "sandpack": 5,
+    "commit": "46a54e0592729712b7640308b53268e84fdc7c9f",
+    "probe": "quiz-answer",
+    "action": "quiz-submit",
+    "charts": [],
+    "tables": []
+  },
+  {
+    "id": "F44",
+    "title": "Contact editor",
+    "topic": "preserving-and-resetting-state",
+    "sandpack": 20,
+    "commit": "46a54e0592729712b7640308b53268e84fdc7c9f",
+    "probe": "name-field",
+    "action": "contact-save",
+    "charts": [],
+    "tables": []
+  },
+  {
+    "id": "F45",
+    "title": "Redux Todo list",
+    "source": "examples/todos",
+    "commit": "67a2f96073a21ce0366b673ff0372daf6ee409c3",
+    "repo": "https://github.com/reduxjs/redux",
+    "action": "redux-todo",
+    "probe": "todos-form",
+    "charts": [],
+    "tables": []
+  },
+  {
+    "id": "F46",
+    "title": "Redux shopping cart",
+    "source": "examples/shopping-cart",
+    "commit": "67a2f96073a21ce0366b673ff0372daf6ee409c3",
+    "repo": "https://github.com/reduxjs/redux",
+    "action": "redux-cart",
+    "probe": "shop-products",
+    "charts": [],
+    "tables": []
+  },
+  {
+    "id": "F47",
+    "title": "Material UI checkout",
+    "source": "docs/data/material/getting-started/templates/checkout",
+    "commit": "1d94055b267ba5f6f0edbcbe8a364d5d2a441385",
+    "repo": "https://github.com/mui/material-ui",
+    "action": "mui-checkout",
+    "probe": "checkout-actions",
+    "charts": [],
+    "tables": []
+  },
+  {
+    "id": "F48",
+    "title": "Material UI dashboard",
+    "source": "docs/data/material/getting-started/templates/dashboard",
+    "commit": "1d94055b267ba5f6f0edbcbe8a364d5d2a441385",
+    "repo": "https://github.com/mui/material-ui",
+    "action": "mui-dashboard",
+    "probe": "dashboard-app-selector",
+    "charts": [],
+    "tables": []
+  }
+]
